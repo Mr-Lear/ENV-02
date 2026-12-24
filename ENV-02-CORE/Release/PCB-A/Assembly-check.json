@@ -1,0 +1,33 @@
+{
+  "scope": "Nominal XY package envelopes vs. neighbours, pads and mounting holes. No tolerances, cable, paste or height qualification.",
+  "nominal_min_gaps_mm": [
+    [
+      0.3535533905932738,
+      "U401",
+      "L401"
+    ],
+    [
+      0.4472135954999599,
+      "R315",
+      "D702"
+    ],
+    [
+      0.44999999999999996,
+      "U701",
+      "C701"
+    ],
+    [
+      0.44999999999999996,
+      "U701",
+      "C702"
+    ],
+    [
+      0.4500000000000029,
+      "U401",
+      "C403"
+    ]
+  ],
+  "body_over_foreign_pad": [],
+  "CPL_center_match_count": 82,
+  "min_hole_center_to_body_mm": 4.9064161277338485
+}

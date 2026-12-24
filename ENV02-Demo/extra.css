@@ -1,0 +1,4 @@
+.tourBar{display:flex;gap:19px;align-items:center;background:#0b302f;color:#d5f5e9;padding:15px 20px;border-radius:12px;margin:24px 0 0;font-size:15px}.tourBar button{flex-shrink:0;color:var(--mint);font-weight:600}.builder{margin-top:16px}.selectors .small{margin-top:9px}.stage svg{max-height:410px}.bill .metric{margin:12px 0}#verdict{font-size:15px}.meter{min-width:0}.kit img{object-fit:cover}.kit small{font-size:13px}
+@media(min-width:761px){.heroBg{background-size:auto 99%;background-position:50% center}.hero:before{background:linear-gradient(90deg,#071b1e 0%,#071b1e 37%,#071b1eb5 42%,transparent 54%),linear-gradient(transparent 91%,#06151999)}}
+@media(max-width:760px){.tourBar{align-items:flex-start;flex-direction:column;gap:4px}.preview{padding:13px}.heroBg{background-size:cover;background-position:center;height:min(47%,78vw);bottom:4%}.hinner{padding-bottom:min(87vw,404px)}.hfoot{font-size:9px;gap:2px}.kit{gap:20px}}
+

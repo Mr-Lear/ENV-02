@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENV-02 CORE · 多舱供电试算</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;margin:auto;padding:3% 4%;font:16px/1.65 'Microsoft YaHei',sans-serif;color:#123138;background:#f4f8f7}h1,h2,p{margin:0 0 14px}h1{font-size:clamp(26px,4vw,38px)}h2{font-size:19px}p,small,label,th{color:#485f65}p,th,label,small{font-size:14px}section{padding:24px;border:1px solid #d5e3de;background:white;border-radius:14px;margin:18px 0}.tag{color:#006e61;font-size:14px;letter-spacing:1px;font-weight:700}.row{display:grid;gap:15px;grid-template-columns:repeat(4,1fr)}input,select{font:inherit;color:#123138;border-radius:6px;padding:9px 7px;border:1px solid #aac5bd;width:100%;background:white}input{font-variant-numeric:tabular-nums}label input,label select{display:block;margin-top:5px}table{width:100%;border-collapse:collapse}td,th{padding:8px;text-align:left;border-bottom:1px solid #e2ebe7}td:first-child{white-space:nowrap;font-weight:600}td:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;color:#07695b}td.bad{color:#ac4519}#summary{background:#153c39;color:white}#summary.fail{background:#6e3520}#summary p{color:#f4fffa;margin:0}#summary b{font-size:24px;display:block}#summary small{color:#e3f7ef}#tbl{overflow:auto}#preset{width:auto;max-width:100%;font-size:15px}a{color:#006e61}h2.flex{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:760px){section{padding:16px}.row{grid-template-columns:1fr 1fr}td,th{padding:6px 4px}td input{min-width:76px}th{font-size:13px}body{font-size:15px}#summary b{font-size:20px}}@media print{*{print-color-adjust:exact}section{break-inside:avoid}}
+</style><body>
+<div class="tag">ENV-02　 /　 CORE　　A0.2</div>
+<h1>多模块供电能力试算</h1>
+<p>从底座向上逐层填入整舱电流。计算采用所有峰值同时出现的保守工况，记录线缆、保护开关与每层触点的压降。默认值为工程假设，无法代替样机负载测试。</p>
+<section id="summary" aria-live="polite"></section>
+<section><h2>电源与底座</h2>
+<div class="row">
+<label>CC 宣告档位<select id="cc"><option value="3">5 V / 3 A</option><option value="1.5">5 V / 1.5 A</option><option value="0.5">默认 / 未知</option></select></label>
+<label>适配器带载输出 V<input type="number" id="volt" value="5" step="any" min="4" max="5.5"></label>
+<label>输入线回路电阻 Ω<input type="number" id="cable" value="0.10" min="0" max="2" step="any"></label>
+<label>底座 5 V 输入 mA<input type="number" id="core" value="560" min="1" max="2000" step="any"></label></div></section>
+<section><h2 class="flex">模块配置<select id="preset" aria-label="组合预设"></select></h2>
+<p>按最近端到最远端排序。未用行的持续、峰值均填 0。第三个模块按链尾有线转接考虑。外接回路填入额外线阻，每层固定的触点电阻已单独计入。</p>
+<div id="tbl"><table><thead><tr><th>位置</th><th>持续 mA</th><th>峰值 mA</th><th>最低 V</th><th>额外 Ω</th><th>峰时端电压</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section><h2>如何判断</h2>
+<p>有舱时要求 3 A 宣告，预加载母线 4.85–5.30 V，运行母线 4.65–5.40 V。底座与上舱的总电流不超过 2 A，所有上舱合计持续 ≤800 mA、峰值 ≤950 mA。每舱至少保留 0.10 V 余量。通过仅表示该组输入满足模型。</p>
+<p>SYS = 适配器电压 − 总峰值电流 ×（输入线阻 + 0.045 Ω）。开关与公共线束再扣除上舱总峰值 × 0.185 Ω。每层先扣除本层及其后所有舱的峰值之和 ×（0.10 Ω + 额外线阻）。各项电流用 A。该模型不含瞬态、电感、温升或电源折返。</p>
+<small>调整电源或表格后自动重算。选择预设会重置各舱数值，保留电源参数。输入仅在当前页面有效。</small></section>
+<script>
+const presets=[["PM + CO₂",[[0.12,0.15,4.5,0],[0.06,0.2,4.5,0]]],["CO₂ + 光学",[[0.06,0.2,4.5,0],[0.08,0.12,4.5,0]]],["PM + CO₂ + 外接光学",[[0.12,0.15,4.5,0],[0.06,0.2,4.5,0],[0.08,0.12,4.5,0.1]]],["高耗电舱 + CO₂",[[0.5,0.75,4.5,0],[0.06,0.2,4.5,0]]],["两只高耗电舱",[[0.5,0.75,4.5,0],[0.5,0.75,4.5,0]]]];
+function evaluateLoad(v,r,base,layers,margin=0.10,cc=3){
+ const steady=layers.reduce((s,m)=>s+m[0],0),peak=layers.reduce((s,m)=>s+m[1],0),sys=v-(r+0.045)*(base+peak),pre=v-(r+0.045)*base;
+ let u=sys-peak*0.185;
+ const ends=layers.map((m,i)=>{u-=(0.10+m[3])*layers.slice(i).reduce((s,n)=>s+n[1],0);return u});
+ const errors=[];
+ if(cc<1.5||layers.length&&cc<3)errors.push('CC 档位不足');
+ if(steady>0.80000001||peak>0.95000001||base+peak>2||base+peak>cc)errors.push('电流超限');
+ if(layers.length&&(pre<4.85||pre>5.30||sys<4.65||sys>5.40))errors.push('母线电压不合格');
+ if(!layers.length&&(sys<4.2||sys>5.4))errors.push('底座输入超出设计区间');
+ ends.forEach((u,i)=>{if(u<layers[i][2]+margin)errors.push('第 '+(i+1)+' 层压降过大')});
+ return {steady,peak,sys,pre,ends,errors}
+}
+const el=id=>document.getElementById(id),field=id=>Number(el(id).value);
+el('preset').innerHTML=presets.map(([name],i)=>'<option value="'+i+'">'+name+'</option>').join('')+'<option value="5">仅底座</option><option value="6" disabled>自定义</option>';
+function choose(){
+const arr=presets[field('preset')]?.[1]||[];
+el('rows').innerHTML=[0,1,2].map(i=>'<tr><td>'+['1 · 近端','2 · 上层','3 · 外接'][i]+'</td>'+(arr[i]||[0,0,4.5,0]).map((v,j)=>'<td><input aria-label="第'+(i+1)+'层'+['持续','峰值','最低电压','附加线阻'][j]+'" type="number" id="n'+i+j+'" step="any" min="'+(j===2?1:0)+'" max="'+[5000,5000,5.5,5][j]+'" value="'+(j<2?Math.round(1000*v):v)+'"></td>').join('')+'<td id="result'+i+'"></td></tr>').join('');
+run()
+}
+function run(){
+const s=el('summary'),a=[];let bad=[...document.querySelectorAll('input')].some(e=>!e.value||!e.validity.valid);
+for(let i=0;i<3;i++){
+const r=[0,1,2,3].map(j=>field('n'+i+j)/(j<2?1000:1));
+if(r[0]>r[1]||(r[1]>0&&i!==a.length))bad=true;
+if(r[1]>0)a.push(r);el('result'+i).textContent='—'
+}
+if(bad){s.className='fail';s.textContent='请按顺序连续填写各舱，检查空值、范围及峰值是否小于持续电流。';return}
+const r=evaluateLoad(field('volt'),field('cable'),field('core')/1000,a,0.10,field('cc'));
+r.ends.forEach((v,i)=>{let e=el('result'+i);e.className=v<a[i][2]+.10?'bad':'';e.textContent=v.toFixed(3)+' V'})
+s.className=r.errors.length?'fail':'';
+s.innerHTML='<h2>'+(r.errors.length?'未通过 · '+r.errors.join('，'):'满足试算条件 · 仍需实测验证')+'</h2><div class="row">'+[['上舱持续',Math.round(1000*r.steady)+' mA'],['上舱峰值',Math.round(1000*r.peak)+' mA'],['峰值母线',r.sys.toFixed(3)+' V'],['末端电压',a.length?r.ends.at(-1).toFixed(3)+' V':'—']].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div><p style="margin-top:14px">预加载母线 '+r.pre.toFixed(3)+' V　/　整机输入峰值 '+Math.round(field('core')+r.peak*1000)+' mA</p>';
+}
+el('preset').onchange=choose;
+document.oninput=e=>{if(e.target.id==='preset')return;if(e.target.closest('tbody'))el('preset').value='6';run()};choose()
+</script></body></html>

@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ENV-02 M11 · 结构试装</title><style>
+body{font:15px/1.72 system-ui,"Microsoft YaHei",sans-serif;background:#eef2f3;color:#1f3440;margin:0}main{max-width:1030px;margin:auto;padding:23px}header,section{background:white;border-radius:14px;padding:22px;margin-bottom:15px}h1,h2,p{margin:0 0 .65em}h1{font-size:28px}h2{font-size:20px}small{color:#246f73;letter-spacing:2px}a{color:#00716a}img{display:block;width:100%;border-radius:9px}article{display:grid;grid-template-columns:1fr 1fr;gap:12px}.assembly{display:grid;grid-template-columns:30% 1fr;gap:20px}figure{margin:0}figcaption{color:#42606d;font-size:13px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:6px;border-bottom:1px solid #e1e7e8;text-align:left}td:first-child{white-space:nowrap;font-weight:600}aside{background:#fff4d9;padding:12px 16px;border-radius:6px}li{padding-bottom:9px}ol{padding-left:22px} @media(max-width:690px){main{padding:9px}header,section{padding:15px}.assembly{display:block}.assembly figure{width:57%;margin:auto}article{grid-template-columns:1fr}td:first-child{white-space:normal}}@media print{body{background:#fff}header,section{padding:6px}main{padding:0}li,tr,figure{break-inside:avoid}}
+</style><main>
+<header><small>ENV-02　CORE · M11　结构验证件</small><h1>基座和空舱试装指南</h1>
+<p>基座 Ø96 × 30 mm，空舱增加 22 mm，叠装后总高 52 mm。顶盖共用，外圈同径、同色端带、直角边。空舱只验证装拆，内底无金属触片，中央避空容纳自由针尖。</p>
+<article><figure><img src="REFERENCE/locked.jpg"><figcaption>空舱装上后，顶盖移到最上层</figcaption></figure><figure><img src="REFERENCE/port.jpg"><figcaption>后侧小圆点表示放入角，竖线表示锁止角。接口采用外形占位。</figcaption></figure></article>
+<p><a href="REFERENCE/M11-Base.step">基座总装 STEP</a>　<a href="REFERENCE/M11-Stack.step">叠装 STEP</a>　<a href="REFERENCE/flip.jpg">查看空舱下表面</a></p>
+<aside>先断开 Type-C、等待模块接口放电，再装拆。试装件仅用于静置验证，移动时托住最下方。整机 STEP 用于看装配关系，请分件上传制造平台。</aside></header>
+<section class="assembly"><figure><img src="REFERENCE/parts.jpg"><figcaption>装配层次示意。由上而下为盖、空舱承座、空舱杯、基座承座、针板及托片、中壳、主板、底座。省略线束及部分小件。</figcaption></figure>
+<div><h2>下单清单</h2><p>全套硬件外壳按 <b>STL 文件夹 01–09 各 1 件</b>下单，单位 mm，原比例。STEP 文件夹为同一批零件的精确模型，二选一即可。纯结构试配先打 01、02、03、05、08、09，另配软环和螺钉。电路板与紧固件另购。</p>
+<table><tr><th>编号</th><th>用途与工艺建议</th></tr>
+<tr><td>01 底座</td><td>银灰，4 根主板支柱，3 个朝下沉孔</td></tr>
+<tr><td>02 中壳</td><td>暖白，后侧 Type-C，正面光窗、声孔，右侧通风</td></tr>
+<tr><td>03 基座承座</td><td>暖白，带 5 个贯通针孔和 4 个主板锁付通道</td></tr>
+<tr><td>04 托片</td><td>黑色绝缘材料，通槽供针尾、线束让位</td></tr>
+<tr><td>05 顶盖</td><td>同 01 银灰，背面为内扣锁槽和针尖避空</td></tr>
+<tr><td>06 声道</td><td>内有 Ø1.7 折弯通道。清通检查后才可装配</td></tr>
+<tr><td>07 光窗</td><td>单独选透明件。也可按 STEP 切 0.8 mm 透明片，勿喷漆</td></tr>
+<tr><td>08 空舱杯</td><td>暖白，三处内扣槽在底面，杯口向上</td></tr>
+<tr><td>09 空舱承座</td><td>暖白，中心实心，无需再配针板</td></tr></table>
+<p><b>工艺选择</b> 优先高精度韧性树脂或细粉 PA12。要求供应商确认 T 头下缘、倒扣槽、细孔及声道能清理，槽内不留支撑，避免打磨锁止面。入口单边放量约 0.28 mm，颈部径向单边 0.24 mm，轴向需靠实物修配。关键尺寸偏差目标 ±0.10 mm，平面翘曲会影响锁止。先试一套，未经实际打样。</p>
+<h2>另备软材与螺钉</h2><p>SOFT 下 10–13 为裁切参考形状。10 是 Ø94.5 × 1 防滑底贴 1 张。11 是外 Ø5.9、内 Ø3、自由厚 1.40 的弹性泡棉环 6 个，每层 3 个，锁定后约 1.25。12、13 各 1 个，对应声道与电路板、声道与外壳间的密封垫。图示安装厚 0.45、约 0.9，可试 0.5 和 1.0 软泡棉压装，保持通孔。</p>
+<p>低头 M2，头径不超过 4.0、高不超过 1.6。M2×8 共 9 颗，底座、基座承座和空舱各 3。M2×6 主板 4 颗。M2×5 托片 4 颗。盲孔名义 Ø1.6 无螺纹，先清孔，按 M2×0.4 用盲孔丝锥限深攻丝。试配时防顶穿和拧裂，底贴待验收后再贴。</p></div></section>
+<section><h2>安装顺序</h2><ol>
+<li>清理细孔和锁槽，先不装电路板。将 01 的声道让位缺口对准 02 声孔，03 的竖线对准 Type-C 口中心，确认 3 组螺钉孔贯通。两只承座各装 3 个软环，先用顶盖确认锁头能落入并可退回。</li>
+<li>把 09 盖入 08，后侧竖线对齐，从上方锁 3 颗 M2×8。此件不装电路。将空舱杯放在基座上，按下方步骤试旋合；再把 05 装到空舱顶部。</li>
+<li>功能样板需先焊好 PCB-B 上的五针，针筒朝上，线孔排在靠后侧。穿线前先套入 04，窄槽对后侧线排。电源及地线绝缘外径按 ≤1.3，信号线 ≤1.0。针板 28 × 16 × 0.6，针脚焊点朝托片槽内，线束从针板下方穿入，在上方焊接。检查是否有余锡顶住塑料，再用 4 颗 M2×5 从托片下方将其压紧在 03 内侧。</li>
+<li>在支架上固定 03，线另一端从主板上方插入 WA 排，在主板背面焊。线排 WA1–5 与 WB1–5 逐根直连。以 USB 在后、从上方看为准，左至右依次为 EXT_5V、GND、RS485_A、RS485_B、ENUM_OUT。两板之间的弯线中心长约 28.69，另加穿板、剥线和焊接长度。先用样线试弯再裁，偏硬线材不能强拉。确认无短接。</li>
+<li>将 06 经 12 粘在主板背面，竖孔轴线对准 MIC61 下的 Ø0.5 声孔，横孔朝向壳壁并贴 13。07 以透明胶少量点在窗孔边缘，勿遮光。USB 下缘可贴薄绝缘片遮挡露出的板边，不能阻挡插头。</li>
+<li>把 01 与 02 从底部锁紧，先保留底贴。将主板与 03 一起从上方缓慢放入，注意声道软垫不可翻边。透过 03 上的四个 Ø4.9 直孔向下放入 M2×6，使用细长磁性批杆锁主板。确认后将 03 外圈三个沉孔用 M2×8 固定。Type-C 中心距桌面 13.5，检查正反插及线材包胶避让。光窗和声道需要实测透射与密封。</li>
+</ol></section>
+<section><h2>锁定与验收</h2><p>从上方看，将上件的短线对准下件的圆点，最宽锁槽对后侧宽头，垂直放下并轻压，顺时针转约 4° 至上下竖线对齐。反向旋回圆点后再提起。用相邻下层作为支撑。靠软环防晃，若卡紧先排查支撑残留和变形，再分档试薄软环。</p>
+<p>断电试装 10 次，检查卡滞、偏摆、壳缝变化、空舱和盖内的针尖擦痕。名义针尖净空 0.56，针筒贯通孔 Ø2.32。再测 100 次和 500 次易损位置。没有实测寿命、装配扭矩或承重保证。</p>
+<p><b>已校核</b>　<a href="REFERENCE/mesh.json">13 类网格及体积</a>　<a href="REFERENCE/assemblies.json">基座与叠装名义干涉</a>　<a href="REFERENCE/poses.json">45 个离散旋合姿态</a>　<a href="REFERENCE/interfaces.json">PCB 关键尺寸</a>。主板位置基于布板源，针板按 Gerber 钻孔和板框核对。装配 STEP 只含主要元件包络，紧固件按芯径占位，未含实际螺纹、所有阻容焊点、线材弹性或连续安装全过程。</p>
+<p>参考 <a href="https://www.vishay.com/docs/84286/veml7700.pdf">Vishay VEML7700 图纸第 1、10 页</a> 和 <a href="https://datasheet.lcsc.com/datasheet/pdf/1f63a9c88229adc68a5cd42c0bd53ec5.pdf?productCode=C7471692#page=3">弹簧针厂图第 3 页</a>。</p>
+</section></main></html>

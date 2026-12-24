@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENV-02 · 两款基座顶盖提案</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.75 "Microsoft YaHei",sans-serif;background:#f4f5f3;color:#1a3035;margin:0}main{max-width:1150px;margin:auto;padding:36px 4% 60px}
+header,nav,.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #c3cecb;padding-bottom:14px;font-size:13px;letter-spacing:2px}b,strong{color:#006b61}h1{font-size:clamp(28px,4vw,44px);margin:28px 0 6px;letter-spacing:-.03em;line-height:1.35}h2{font-size:21px;line-height:1.5;margin:0 0 9px}p{margin:4px 0 14px}nav{margin:26px 0 14px}button{border:0;border-radius:6px;padding:10px 16px;font:inherit;cursor:pointer;background:#e2e7e4;color:#234}button[aria-pressed=true]{background:#0b655e;color:white}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}article,section{background:#fff;border:1px solid #e1e5e3;border-radius:12px;overflow:hidden}section{margin-top:20px}article>div,section{padding:22px 25px}img{display:block;width:100%}.meta{font-size:13px;color:#536b6d;margin-bottom:6px}.minor{color:#52696c;font-size:14px}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}th,td{border-bottom:1px solid #dce5e2;padding:9px 6px;vertical-align:top}th{width:18%;font-weight:500;color:#466062}td{width:41%}li{margin:9px 0}ol{padding-left:22px}footer{margin:20px 0;font-size:13px;color:#546e70}
+@media(max-width:710px){.grid{grid-template-columns:1fr}main{padding:16px 4%}section,article>div{padding:15px}th,td{font-size:13px;padding:6px 3px}nav{position:sticky;top:0;background:#f4f5f3;padding:8px 0}nav span{display:none}}
+@media print{body{background:white;font-size:12px}main{padding:0}nav{display:none}.grid{grid-template-columns:1fr 1fr}article,section{break-inside:avoid}article>div,section{padding:12px}.minor{font-size:12px}}
+</style>
+<main>
+<header><strong>ENV-02　/　工业设计</strong><span>M02　·　基座顶盖方案评审</span></header>
+<h1>一个基座，两种顶面</h1>
+<p>单独使用时盖住触点，扩展时取下顶盖，接上专业舱，再把顶盖装到具有同款接口的最上层。两款均为 Ø96 × 65 mm，尺寸含脚垫和顶盖。</p>
+<nav><div><button id="closed" aria-pressed="true" onclick="switchView(false)">单机外观</button> <button id="lift" aria-pressed="false" onclick="switchView(true)">拆盖看结构</button></div><span class="minor" id="caption">同一视角、光线和机身配色</span></nav>
+<div class="grid">
+<article><img alt="全覆盖顶盖装配效果" src="@@A-closed@@"><img alt="全盖内侧及卡扣" hidden style="display:none" src="@@A-lift@@">
+<div><div class="meta"><b>01　/　建议标配</b><span>Ø96 mm　·　暖白</span></div><h2>全覆盖可拆卸顶盖</h2>
+<p>整片顶面延续圆柱轮廓，遮住螺钉、卡槽和五针接口。前方只留一条环形接缝，后沿预留 14 mm 宽的指甲位。</p>
+<p><b>怎么拆</b>　从后沿起手，双手捏住外缘向上取下。装回时对准后方定位键，垂直压入。</p>
+<p class="minor">建议先用哑光绝缘塑胶。大面积平盖要检查翘曲、接缝均匀性和中心按压挠度。起盖时还需验证单侧受力会不会卡住另一侧。</p></div></article>
+<article><img alt="中央装饰盖装配效果" src="@@B-closed@@"><img alt="中央盖内侧及卡扣" hidden style="display:none" src="@@B-lift@@">
+<div><div class="meta"><b>02　/　可选外观</b><span>Ø73 mm　·　暖灰</span></div><h2>中央接口装饰盖</h2>
+<p>中间是略微凸起的圆盘，保留单侧 11.5 mm 宽的白色外圈。圆盘覆盖五针、定位槽与两侧卡孔，外圈三处螺钉另配同色塞盖。</p>
+<p><b>怎么拆</b>　用指腹捏住圆盘两侧，垂直拔起。装回时按定位键对准。圆盘没有按键或旋钮功能。</p>
+<p class="minor">建议用暖灰色哑光绝缘塑胶，图中金属观感与丝印仅作外观参考。验证圆盘是否好捏、台阶能否擦净，以及用户会不会误当作旋钮。</p></div></article>
+</div>
+<section><h2>共用结构与差异</h2>
+<table><tr><th>比较项</th><td><b>01　全盖</b></td><td><b>02　中央盖</b></td></tr>
+<tr><th>独立附件</th><td>1 件顶盖</td><td>1 件顶盖和 3 个螺钉塞</td></tr>
+<tr><th>盖体体积</th><td>17.79 cm³</td><td>11.58 cm³，较全盖少约 35%，未含塞盖</td></tr>
+<tr><th>成本影响</th><td>盖体用料较多，零件数少</td><td>用料较少，增加装塞、印字与检验工序</td></tr>
+<tr><th>清洁与维护</th><td>顶面平整，外周接缝需检查</td><td>环形台阶易积灰，螺钉塞要验证防脱</td></tr>
+<tr><th>适用方向</th><td>长期独立摆放，尽量弱化接口</td><td>希望强调品牌识别或提供换色附件</td></tr></table>
+<p class="minor" style="margin-top:15px">核算依据为 CAD 实体体积。实际单价还取决于材料、模具、良率和装配，当前未询价。两款通用定位环、偏心键、两侧卡钩和三点支承，无磁铁、无电气连接。</p></section>
+<section><h2>下一轮打样计划</h2>
+<ol><li><b>先做一套接口和两只盖子。</b> 采用同一套 M02 承座。先试空壳，再装五针试片。记录起盖力、侧向晃动、误装阻挡、装回后的面差。优先检查后侧开口和中央盘抓握空间。</li>
+<li><b>模拟单机日常使用。</b> 让首次接触产品的人自行拆装，观察是否误按、误旋、需要工具或会连基座一起提起。擦拭顶面和环槽，比较灰尘残留。</li>
+<li><b>确认扩展与耐久。</b> 用同一套上舱试件试配，验证卡钩回弹和针尖落点。建议每款先做 100 次手动拆装筛查，记录首末次拔力、松动、发白与裂纹。用压痕纸检查盖体受压是否碰针。此轮筛查不代表量产寿命。</li></ol>
+<p><b>选型建议</b>　若全盖能顺利徒手拆装、无明显翘边且按压不碰针，首发只量产全盖。中央盖保留作备选，待验证外观偏好和装配成本再决定。</p></section>
+<section><h2>工程边界</h2>
+<p>为保持总高 65 mm，M02 将锁合面从 65 降到 61 mm，触点板安装面降至 54.8 mm，支承点分布半径从 38 改为 29 mm。自由针尖高 60.8 mm，盖内顶面高 63 mm，名义避空 2.2 mm。装上专业舱试件后接触面高 60 mm，名义压缩 0.8 mm。主板顶面仍为 34 mm。</p>
+<p class="minor">两种整机和上舱试件分别通过 STEP 回读与静态实体干涉检查。新旧版本承座尺寸有变化，勿混用。尚未验证公差、压盖变形、卡钩拔力、注塑脱模或防尘等级。渲染图仅表达配色和结构方向，拆盖图将盖子翻转以展示背面。无实物测试结论。</p></section>
+<footer>ENV-02　·　M02　/　结构与外观评审稿　/　尺寸单位 mm</footer></main>
+<script>function switchView(lift){document.querySelectorAll("article").forEach(a=>a.querySelectorAll("img").forEach((im,i)=>{im.hidden=(i!==Number(lift));im.style.display=im.hidden?"none":"block"}));document.getElementById('closed').setAttribute('aria-pressed',String(!lift));document.getElementById('lift').setAttribute('aria-pressed',String(lift));document.getElementById('caption').textContent=lift?'盖子翻转展示内侧，实际拆卸方向为垂直向上':'同一视角、光线和机身配色'}</script></html>

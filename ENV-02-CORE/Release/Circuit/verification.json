@@ -1,0 +1,50 @@
+{
+  "scope": "Electrical connectivity only. Layout, assembly, native DRC and measurements are separate.",
+  "schematic_pdf_pages": 5,
+  "legacy_pins": 302,
+  "pins": 312,
+  "changed": {
+    "J301.A6": [
+      "NC",
+      "USB_DP"
+    ],
+    "J301.A7": [
+      "NC",
+      "USB_DM"
+    ],
+    "J301.B6": [
+      "NC",
+      "USB_DP"
+    ],
+    "J301.B7": [
+      "NC",
+      "USB_DM"
+    ],
+    "U201.13": [
+      "NC",
+      "MCU_DM"
+    ],
+    "U201.14": [
+      "NC",
+      "MCU_DP"
+    ]
+  },
+  "added": {
+    "D304.1": "USB_DP",
+    "D304.2": "GND",
+    "D304.3": "USB_DM",
+    "D304.6": "USB_DP",
+    "D304.5": "SYS_5V",
+    "D304.4": "USB_DM",
+    "R317.1": "USB_DP",
+    "R317.2": "MCU_DP",
+    "R318.1": "USB_DM",
+    "R318.2": "MCU_DM"
+  },
+  "tests": [
+    "KiCad PASS  87 populated BOM references / 312 pins / 359 segments / 24 NC / 56 nets",
+    "EasyEDA Std PASS  87 populated BOM references / 312 pins / 359 segments / 24 NC / 56 nets",
+    "Pin assignment and harness order PASS. Not a substitute for native ERC or bench validation.",
+    "PCB-A PASS  82 SMT positions / 43 distinct order codes. PCB-B: 5 hand-fitted pins."
+  ]
+}

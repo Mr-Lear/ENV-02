@@ -1,0 +1,13 @@
+{
+  "M11-Base": {
+    "solids": 69,
+    "intersections_mm3": []
+  },
+  "M11-Stack": {
+    "solids": 77,
+    "intersections_mm3": []
+  },
+  "lift_1": [],
+  "lift_2": [],
+  "lift_3": []
+}

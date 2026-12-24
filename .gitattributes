@@ -1,0 +1,8 @@
+# Preserve the exact bytes of fabrication files, checksums and offline demos.
+* -text
+*.zip binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.stl binary
+*.eprj3 binary

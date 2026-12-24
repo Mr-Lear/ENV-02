@@ -1,0 +1,44 @@
+{
+  "build": "4.1.128",
+  "mode": "OFFLINE",
+  "project": "ENV02-CORE-EVT-A",
+  "formatCheck": {
+    "error": 0,
+    "warning": 0,
+    "info": 1,
+    "byCode": {
+      "REF_UNVERIFIABLE": 1
+    }
+  },
+  "externalSchematicReferenceResolved": true,
+  "strictSchematicDRC": true,
+  "issues": [],
+  "netlistOnReopenMatches": true,
+  "symbols": 119,
+  "pins": 302,
+  "nets": 52,
+  "nc": 30,
+  "pinMapMismatches": 0,
+  "bomReferences": 84,
+  "footprintSources": {
+    "LCSC": 77,
+    "test": 18,
+    "solder bridge": 4,
+    "R0603 generic": 3,
+    "DNP trial": 1,
+    "R1206 generic": 1,
+    "harness": 10,
+    "trial PTH": 5
+  },
+  "archive": {
+    "FOOTPRINT": 23,
+    "SYMBOL": 71,
+    "DEVICE": 71,
+    "BOARD": 1,
+    "SCH": 1,
+    "SCH_PAGE": 1,
+    "CONFIG": 1
+  },
+  "PCB_DRC": "not run",
+  "bench": "not tested"
+}

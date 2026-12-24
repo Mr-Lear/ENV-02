@@ -1,0 +1,21 @@
+from pathlib import Path
+def get(name):return Path(name).read_text('utf-8-sig')
+def put(name,s):Path(name).write_text(s,encoding='utf-8',newline='\n')
+s=get('index.tpl')
+s=s.replace('模块化环境感知终端 · 交互产品手册','模块化多模态远程监控 · 交互产品手册').replace('<nav>','<nav><a href="#watch">远程值守</a>').replace('ENV-02　/　模块化环境感知终端','ENV-02　/　模块化多模态远程监控').replace('一台基座，<br>按任务叠加感知','画面没变，<br>现场变了').replace('今天记录实验室的温升，明天追踪产线的粉尘，下一次让机器人感知光线变化。换上需要的传感舱，沿用同一套数据接口。','凌晨两点，测试台的绿灯还亮着。风扇声变轻了，振动减弱了，机壳温度开始上升。打开手机，回看现场从哪一分钟开始变化。').replace('<a class="primary" id="firstAction" href="#build">亲手组装一台 <b>↗</b></a><a class="outline" href="#field">回看夜间实验 ↓</a>','<a class="primary" href="#watch">体验远程值守 ↓</a><a class="outline" id="firstAction" href="#build">选配设备 ↗</a>').replace('0–2 <em>舱</em></b><small>首轮叠装验证范围','12 <em>种</em></b><small>可选传感舱 · 规划').replace('<section class="wrap kit">',get('remote.html')+'\n<section class="wrap kit">')
+s=s.replace('先选连接，再叠加感知。','一台基座，按任务叠加感知。').replace('选择基座和所需模块，观看装配过程。基座单独使用也能采集六类基础数据。','基座已有温湿度、声、光和六轴运动感知。再选专业舱，按需加入独立供电环。试试八舱组合，查看供电从哪一层分开。').replace('<div class="tourBar">','<div class="tourBar"><button id="bigKit">一键装配八舱 ↗</button>').replace('同一台 Wi-Fi 基座，从早班到夜间复核','从一台基座到多段独立供电').replace('<div id="order"></div>','<div id="quick"></div><div id="order"></div>').replace('02　专业舱','02　专业舱').replace('<p class="small">舱卡标注','<div class="feedChoice"><label for="feed">扩展供电</label><select id="feed"><option value="auto">自动分段 · 按预算加供电环</option><option value="manual">自定义 · 指定独立供电起点</option><option value="base">只用基座供电</option></select></div><p class="small">舱卡标注').replace('<div class="bill">','<div class="bill" id="bill"><div id="layout"></div>').replace('<label for="power">供电条件','<label for="power">基座供电条件').replace('仅比较扩展舱电流。','演示假定每只供电环都外接独立合规电源，给上方新段供电。每段暂按持续 800 mA、启动 950 mA 试算，基座段另计。不含基座和供电环自耗。').replace('规格试算限制为两舱。先进光学和视觉舱需要无遮挡，只能二选一放在顶部，采用自带顶面的设计。普通舱可交换次序，启动预算随次序变化。超过两舱时可另配基座，分开部署。','可选 12 类舱，每类一只。光谱舱自动置顶，侧视视觉舱预留上行触点。供电环为新增概念件，拟断开上下段 5 V 正极，独立限流、防反灌，数据与枚举链路跨段转接。独立供电不等于允许直接并接电源。需要验证参考地、掉电保护、总线负载、同步、温漂与抗倾倒性能。首轮实物仍计划先验证 0–2 舱，多层装配仅作方案演示。').replace('当前演示只在 Wi-Fi 方案下开放。','视觉舱独立联网，若基座用 USB 或蓝牙，需由常在线接收端对齐时间。').replace('一氧化碳、臭氧及烟雾感知属于后续研究方向','一氧化碳和臭氧舱为研究选项，烟雾感知留待后续')
+s=s.replace('先服务需要反复复测的工位。','先帮值班人判断，何时值得回现场。').replace('优先面向电子研发、可靠性测试和小批量试制团队。对这些用户，购买理由是能否少跑一次现场、缩短一次排查，或让下一轮测试可以复现。','首批面向有夜间测试、跨班交接或禁拍工位的团队。用户熟悉远程查看、收到提醒和回放事件。ENV-02 把这套体验带到设备与环境上，先用不采集图像的基座起步，再为具体任务增加专业舱。')
+s=s.replace('<div class="evidence">','''<div class="routes"><div><strong>熟悉的远程查看</strong><p><a href="https://www.mi.com/global/support/faq/details/KA-509023/" target="_blank" rel="noopener noreferrer">小米 C500 Dual</a> 已能在检测到移动或婴儿哭声等事件时提醒用户。工位用户同样需要知道，什么时候值得打开手机。</p></div><div><strong>已有企业方案</strong><p><a href="https://help.verkada.com/air-quality/configuration/integrate-verkada-cameras-with-air-quality-sensors" target="_blank" rel="noopener noreferrer">Verkada</a> 可把空气质量传感器与摄像头关联查看。环境数据和影像联动已有先例，市场机会在于把使用门槛降到单个工位。</p></div><div><strong>我们要验证的差异</strong><p>一台可自选传感器的桌面终端，让不允许录像的团队也能远程复盘。换任务时复用基座和数据格式，按需加舱。重点验证布置时间、误报次数和实际加购率。</p></div></div><div class="evidence">''')
+put('index.tpl',s)
+s=get('scenes.js').replace("h:35,top:true}", """h:35},
+probe:{name:'接触温度舱',code:'TEMP',desc:'外接探头 · 机壳温升',ma:38,peak:65,h:18},
+dp:{name:'差压舱',code:'ΔP',desc:'双气管 · 滤网压差',ma:58,peak:100,h:26},
+co:{name:'CO 舱',code:'CO',desc:'一氧化碳趋势 · 研究',ma:45,peak:86,h:23},
+o3:{name:'臭氧舱',code:'O₃',desc:'O₃ 趋势 · 研究',ma:62,peak:98,h:25}""").replace('授权快照 · 独立联网','侧视快照 · 独立联网')
+put('scenes.js',s)
+s=get('build.cjs').replace("get('polish.css')","get('polish.css')+'\\n'+get('watch.css')").replace("get('builder.js')","get('builder.js')+'\\n'+get('watch.js')").replace(".replace('@@kit@@'",".replace('@@watch@@',await img('assets/watch.png',1350,88)).replace('@@kit@@'").replace("const path='../ENV-02-模块化环境感知终端-交互产品手册.html'","const path='../ENV-02-多模态远程监控-交互产品手册.html'")
+s=s.replace("fs.writeFileSync(path,html)","""fs.writeFileSync(path,html)
+const page='../sensor-device/index.html',old=get(page)
+const meta=old.slice(old.indexOf('<meta name="description"'),old.indexOf('<style>')).replace(/一台基座，按任务叠加感知/g,'画面没变，现场变了').replace(/从实验室远程值守到机器人训练[^"]*/,'ENV-02 模块化多模态远程监控，体验声级、振动与温升联动回放，组合 12 种传感舱，分段独立供电。').replace(/体验五种应用场景[^"]*/,'绿灯还亮着，风扇还在转吗？远程回看声级、振动和温度的变化。')
+fs.writeFileSync(page,html.replace('<style>',meta+'<style>'))""")
+put('build.cjs',s)

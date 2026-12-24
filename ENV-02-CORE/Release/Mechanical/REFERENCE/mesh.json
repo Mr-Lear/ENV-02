@@ -1,0 +1,132 @@
+{
+  "01_Base": {
+    "triangles": 17986,
+    "bad_edges": 0,
+    "volume_mm3": 20138.14,
+    "bbox_mm": [
+      96.0,
+      96.0,
+      9.2
+    ]
+  },
+  "02_Sleeve": {
+    "triangles": 15162,
+    "bad_edges": 0,
+    "volume_mm3": 9211.36,
+    "bbox_mm": [
+      96.0,
+      96.0,
+      15.0
+    ]
+  },
+  "03_Deck": {
+    "triangles": 26730,
+    "bad_edges": 0,
+    "volume_mm3": 46647.85,
+    "bbox_mm": [
+      96.0,
+      96.0,
+      10.35
+    ]
+  },
+  "04_BoardB_clamp": {
+    "triangles": 3732,
+    "bad_edges": 0,
+    "volume_mm3": 611.65,
+    "bbox_mm": [
+      27.8,
+      15.8,
+      2.0
+    ]
+  },
+  "05_Cap": {
+    "triangles": 2108,
+    "bad_edges": 0,
+    "volume_mm3": 24731.84,
+    "bbox_mm": [
+      96.0,
+      96.0,
+      3.5
+    ]
+  },
+  "06_Mic_duct": {
+    "triangles": 1798,
+    "bad_edges": 0,
+    "volume_mm3": 239.33,
+    "bbox_mm": [
+      9.0,
+      5.6,
+      5.15
+    ]
+  },
+  "07_Clear_window": {
+    "triangles": 924,
+    "bad_edges": 0,
+    "volume_mm3": 46.39,
+    "bbox_mm": [
+      9.6,
+      0.8,
+      7.2
+    ]
+  },
+  "08_Upper_cup": {
+    "triangles": 7556,
+    "bad_edges": 0,
+    "volume_mm3": 32420.28,
+    "bbox_mm": [
+      96.0,
+      96.0,
+      15.0
+    ]
+  },
+  "09_Upper_deck": {
+    "triangles": 15206,
+    "bad_edges": 0,
+    "volume_mm3": 48233.53,
+    "bbox_mm": [
+      96.0,
+      96.0,
+      10.35
+    ]
+  },
+  "10_Feet_x1": {
+    "triangles": 912,
+    "bad_edges": 0,
+    "volume_mm3": 7012.92,
+    "bbox_mm": [
+      94.5,
+      94.5,
+      1.0
+    ]
+  },
+  "11_Ring_x6": {
+    "triangles": 1832,
+    "bad_edges": 0,
+    "volume_mm3": 28.38,
+    "bbox_mm": [
+      5.9,
+      5.9,
+      1.4
+    ]
+  },
+  "12_Mic_PCB_seal_x1": {
+    "triangles": 932,
+    "bad_edges": 0,
+    "volume_mm3": 7.69,
+    "bbox_mm": [
+      4.4,
+      4.4,
+      0.45
+    ]
+  },
+  "13_Mic_wall_seal_x1": {
+    "triangles": 1078,
+    "bad_edges": 0,
+    "volume_mm3": 18.83,
+    "bbox_mm": [
+      0.9,
+      5.6,
+      4.7
+    ]
+  }
+}

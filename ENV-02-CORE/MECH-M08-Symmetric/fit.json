@@ -1,0 +1,188 @@
+{
+  "assembly_collisions": [],
+  "rigid_path": [
+    {
+      "deg": 20,
+      "lift": 6.1,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 5,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 4,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 3,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 2,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 1,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 0.5,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 0.2,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 20,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 18,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 16,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 14,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 12,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 10,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 8,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 6,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 4,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 3,
+      "lift": 0,
+      "flex_required": 0.098,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 2.5,
+      "lift": 0,
+      "flex_required": 0.2338,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 2,
+      "lift": 0,
+      "flex_required": 0.2947,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 1.8,
+      "lift": 0,
+      "flex_required": 0.3,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 1.5,
+      "lift": 0,
+      "flex_required": 0.288,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 1,
+      "lift": 0,
+      "flex_required": 0.213,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 0.5,
+      "lift": 0,
+      "flex_required": 0.0604,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    },
+    {
+      "deg": 0,
+      "lift": 0,
+      "flex_required": 0,
+      "hard_collision": 0.0,
+      "tip_after_radial_shift": 0.0
+    }
+  ],
+  "locked_lift_1_overlap_mm3": 33.17286,
+  "flex_nominal_peak_mm": 0.3,
+  "free_pin_to_cap_mm": 1.7,
+  "height": 32.5,
+  "band_top_mm": 3.5,
+  "band_bottom_mm": 3.5,
+  "gap_top_mm": 0.4,
+  "gap_bottom_mm": 0.4
+}

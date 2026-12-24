@@ -1,0 +1,33 @@
+{
+  "A": {
+    "solids": 22,
+    "height": 65.0,
+    "overlap_mm3": [],
+    "volume_cm3": 17.793,
+    "tip_gap": [
+      2.2,
+      2.2,
+      2.2,
+      2.2,
+      2.2
+    ]
+  },
+  "B": {
+    "solids": 25,
+    "height": 65.0,
+    "overlap_mm3": [],
+    "volume_cm3": 11.582,
+    "tip_gap": [
+      2.2,
+      2.2,
+      2.2,
+      2.2,
+      2.2
+    ]
+  },
+  "gauge": {
+    "solids": 27,
+    "height": 65.0,
+    "overlap_mm3": []
+  }
+}

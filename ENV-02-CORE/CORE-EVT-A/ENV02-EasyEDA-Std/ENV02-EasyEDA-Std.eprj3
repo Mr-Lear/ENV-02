@@ -1,0 +1,59 @@
+{
+  "name": "ENV02-EasyEDA-Std",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-21 17:53:01",
+  "updated_at": "2026-12-21 17:53:01",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": "{\"type\":\"DOCHEAD\"}||{\"docType\":\"BOARD\",\"client\":\"dcc7a2d486ed45cb\",\"uuid\":\"3e4e5d87c113e90e\",\"updateTime\":1797846781205,\"version\":\"1797846781205\",\"editVersion\":\"4.1.128\",\"user\":{\"uuid\":\"CONFIG\"}}|\n{\"type\":\"META\",\"ticket\":144,\"id\":\"META\"}||{\"title\":\"ENV02-EasyEDA-Std\",\"zIndex\":-1}|\n{\"type\":\"DOCHEAD\"}||{\"docType\":\"CONFIG\",\"client\":\"dcc7a2d486ed45cb\",\"uuid\":\"CONFIG\",\"updateTime\":1797846781205,\"version\":\"1797846781205\",\"editVersion\":\"4.1.128\",\"user\":{\"uuid\":\"CONFIG\"}}|\n{\"type\":\"META\",\"ticket\":1,\"id\":\"META\"}||{\"defaultSheet\":\"\"}",
+  "profile": {
+    "boards": {
+      "3e4e5d87c113e90e": {
+        "uuid": "3e4e5d87c113e90e",
+        "title": "ENV02-EasyEDA-Std",
+        "zIndex": -1
+      }
+    },
+    "schematics": {
+      "240b9c508235f5e1": {
+        "uuid": "240b9c508235f5e1",
+        "name": "ENV02-EasyEDA-Std",
+        "board": "3e4e5d87c113e90e",
+        "source": "",
+        "version": "1797846781205",
+        "updateTime": 1797846781205
+      }
+    },
+    "sheets": {
+      "30968987fbc1647d": {
+        "uuid": "30968987fbc1647d",
+        "title": "Sheet_1",
+        "schematic_uuid": "240b9c508235f5e1",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797846781205",
+        "updateTime": 1797846781205
+      }
+    },
+    "pcbs": {},
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "C:\\Users\\gmo99\\Desktop\\PROJECT\\sensor\\ENV-02-CORE\\CORE-EVT-A/",
+      "username": "",
+      "nickname": ""
+    }
+  }
+}

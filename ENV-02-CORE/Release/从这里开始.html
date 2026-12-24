@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ENV-02 · 工程样机下单与装配</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif;color:#143334;background:#f0f3f3}main{max-width:1040px;margin:auto;padding:26px 16px}section,header{padding:24px;background:white;border-radius:16px;margin-bottom:14px}header{background:#0e3032;color:#fff;overflow:hidden}p{margin:9px 0}a{color:#00665e;text-underline-offset:3px}a.cta{display:inline-block;color:white;background:#087267;text-decoration:none;padding:7px 14px;border-radius:6px;margin:4px 8px 4px 0}header a,small{color:#a2eed1}.grid,header{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid section{min-width:0}img{width:100%;display:block;border-radius:10px}header img{align-self:center}h1,h2{line-height:1.35;margin:8px 0}h1{font-size:28px}h2{font-size:20px}aside{background:#fff1d7;padding:14px;margin:12px 0;border-radius:9px;color:#71421c}li{margin-bottom:6px}ol{padding-left:20px}.hint{color:#53696a;font-size:13px}@media(max-width:700px){.grid,header{display:block}section,header{padding:17px}header img{margin-top:14px}}
+</style>
+<main><header><div><small>ENV-02　 /　CORE A0.3　 ×　 M11</small><h1>基座与空舱 · 首件打样</h1><p>Ø96 mm，单机高 30 mm，叠装高 52 mm。主板共用 USB、蓝牙和 Wi-Fi 硬件。空舱只验证机械配合。</p><p>先解压整包，再按下方三个项目分开上传。两块 PCB 板厚不同。</p><a href="产品说明书.html">打开交互产品说明书 ↗</a></div><img src="Mechanical/REFERENCE/locked.jpg" alt="M11 带空舱的装配渲染"></header>
+<section><h2>01　外壳与旋合样件</h2>
+<a class="cta" href="M11-Print-9pcs.zip">9 个独立 STL</a><a href="Mechanical/装配与下单.html">装配图、STEP 与软料清单 ↗</a>
+<p>解压后 01–09 各 1 件，单位 mm，原比例。优先韧性树脂，07 光窗单独做透明件。确认锁槽可清除支撑，06 声道贯通。低头 M2×8 共 9 颗、M2×6 共 4 颗、M2×5 共 4 颗。另备 6 个弹性泡棉环、底贴和声道密封垫，详见装配图。</p>
+<p>先不装电路试旋。对准后侧宽槽，俯视顺时针约 4° 至止挡，反向旋回拆卸。顶盖移到空舱顶部。装板后断电并待接口放电再拆装。</p></section>
+<div class="grid"><section><h2>02　主板 A · 四层与顶面贴片</h2>
+<a class="cta" href="PCB-A/CORE-A03-Gerber.zip">A 板 Gerber</a><a href="PCB-A/PCB-A-BOM.csv">BOM</a>　<a href="PCB-A/PCB-A-CPL.csv">CPL</a>　<a href="PCB-A/PCB-A-Assembly.pdf">装配图</a>
+<p>FR-4，厚 1.6 mm，外铜 1 oz、内铜 0.5 oz，沉金，绿油白字，过孔盖油。外框约 82.79 × 89.60 mm。层序 GTL → G1 地 → G2 3V3 → GBL，两内层均为正片。</p>
+<p>选择顶面贴片，核对 43 种、82 个位号。请工厂复核 90 Ω USB 差分叠层、4 个 USB 金属化槽及 Ø0.50 mm 麦克风非金属化声孔。核实主控天线朝左，USB 朝上，光窗朝下，麦克风底孔对位，所有极性与装配图相同。</p>
+<a href="PCB-A/下单与首件检查.md">主板参数</a>　<a href="PCB-A/CAM-readback.json">铜层回读</a></section>
+<section><h2>03　针板 B · 双层手焊</h2>
+<a class="cta" href="PCB-B/ENV02-B-Gerber.zip">B 板 Gerber</a><a href="PCB-B/README.md">接线对照</a>
+<p>28 × 16 mm，FR-4，厚 0.6 mm，1 oz，沉金，绿油白字。10 个镀通孔，4 个安装孔。另购 5 颗 C7471692 直插弹簧针和 5 根软线。</p>
+<img src="PCB-B/B-top.png" alt="针板俯视">
+<p class="hint">USB 在上，针尖朝向观察者。上排线孔，下排插针。按 +、G、A、B、E 对应扩展电源、地、RS-485 A、B、枚举。两板同号直连。</p></section></div>
+<section><h2>04　首件通电前</h2><aside>裸板上 4 个焊桥开路，默认贴片不会闭合。SJ301、SJ201、SJ302 分段接通电源。SJ701 接通基座端 120 Ω 终端电阻。每次补焊都须先断电。</aside>
+<ol><li>先核对阻值、方向、焊桥和对地短路。只闭合 SJ301，用限流 5 V 电源检查 TP302 和 TP402，后者标称约 3.33 V。断电再闭合 SJ201。扩展支路最后接入。</li><li>通过 UART0 测试焊盘首烧。当前交付不含完整应用固件，USB 枚举、传感器采集、蓝牙与联网要独立验证。先测启动电流及挂起功耗，再接电脑。</li><li>5 V / 3 A 是供电输入档，整机设计持续预算 2 A。上舱共用 0.80 A，受控峰值 0.95 A。低供电档关扩展。空舱没有电气触片，不能用于验证带载。</li></ol>
+<a href="Circuit/output/pdf/ENV02-CORE-SCH.pdf">五页原理图</a>　<a href="Circuit/README.md">电路与首烧</a>　<a href="Circuit/CORE-A0.3-BOM.csv">整机电子物料</a>　<a href="https://www.jlc.com/portal/vtechnology.html">嘉立创工艺能力</a>
+<p class="hint">工程样机资料。完成数字模型与 CAM 核对，仍需工厂 DFM、阻抗及贴片方向确认。尚未生产、试装或通电。旧 A0.2 专业版不含 USB 数据连接。</p></section></main></html>

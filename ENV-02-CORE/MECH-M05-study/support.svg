@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="800" viewBox="0 0 1320 800">
+<title>ENV-02 触点板夹持和定位方案</title>
+<style>
+text{font:20px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#193745}
+.title{font-size:31px;fill:white;font-weight:bold}.head{font-size:23px;font-weight:bold}
+.small{font-size:17px}.label{font-size:18px;fill:#136d67;font-weight:bold}
+.hint{fill:#a54618;font-weight:bold;font-size:18px}
+.me{fill:#dce6ec;stroke:#637d8a;stroke-width:1.4}.board{fill:#71c1ad;stroke:#146454;stroke-width:1.5}
+.holder{fill:#365669;stroke:#173744;stroke-width:1.3}.pin{fill:#eeb955;stroke:#895c18;stroke-width:1.4}
+.lead{stroke:#567481;stroke-width:1.6;fill:none}
+</style>
+<defs>
+<marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#bc5227"/></marker>
+<g id="screw"><circle r="34" fill="#a9bbc5" stroke="#5a7583" stroke-width="2"/><path d="M-18 0H18M0-18V18" stroke="#425b6b" stroke-width="7"/></g>
+<g id="pad"><circle r="19.55" class="pin"/><circle r="8.5" fill="#79604b"/></g>
+<g id="wire"><circle r="17.85" fill="#d0dae0" stroke="#4c6675" stroke-width="1.2"/><circle r="8.5" fill="#254151"/></g>
+</defs>
+<rect width="1320" height="800" fill="#f2f5f6"/>
+<rect width="1320" height="84" fill="#173746"/>
+<text x="35" y="54" class="title">ENV-02　/　触点板怎么固定</text>
+<text x="1279" y="51" style="fill:#d3e8ea" text-anchor="end">M04 → M05　·　结构评审　/　mm</text>
+<rect x="24" y="106" width="622" height="548" fill="white" rx="10"/>
+<rect x="663" y="106" width="633" height="548" fill="white" rx="10"/>
+<text x="49" y="149" class="head">01　受力剖面</text><text x="618" y="148" text-anchor="end" class="small">合并示意 · 非等比例</text>
+<rect x="64" y="178" width="416" height="32" rx="3" class="me"/>
+<rect x="163" y="210" width="64" height="8" class="pin"/>
+<text x="498" y="202" class="small">上舱平触片</text>
+<path d="M63 290H164V410H63ZM226 290H480V410H226Z" class="me"/>
+<path d="M303 412V311H335V412" fill="#fff" stroke="#698591" stroke-width="1.5"/>
+<path d="M184 268V226Q195 210 206 226V268" class="pin"/>
+<path d="M176 268H214V410H202V449H188V410H176Z" class="pin"/>
+<rect x="71" y="410" width="395" height="17" class="board"/>
+<path d="M73 427H146V477H73Z M244 427H464V477H244Z" class="holder"/>
+<path d="M306 325L319 318L332 325V477H359V506H279V477H306Z" fill="#93a9b5" stroke="#405a68" stroke-width="2"/>
+<path d="M306 337l26 -8M306 351l26 -8M306 365l26 -8M306 379l26 -8M306 393l26 -8" class="lead"/>
+<path d="M159 427L182 444H208L232 427Z" fill="#b6c4cf" stroke="#6b838e"/>
+<text x="376" y="349" class="small">上部</text><text x="376" y="374" class="small">承座</text>
+<path d="M119 232V270M119 316V397M119 435V467M268 435V467" stroke="#bc5227" stroke-width="3" marker-end="url(#a)"/>
+<path d="M319 552V513" stroke="#bc5227" stroke-width="3.3" marker-end="url(#a)"/>
+<path d="M466 418H488M465 451H488M360 491H488" class="lead"/>
+<text x="497" y="423" class="label">PCB-B 0.6</text>
+<text x="497" y="458" class="small">托板厚 2.0</text>
+<text x="497" y="498" class="small">螺钉向上锁</text>
+<text x="64" y="540" class="small">针尾、焊锡避空</text><path d="M193 519V456" class="lead"/>
+<text x="348" y="548" class="hint">4 × M2 级，长 6 试配</text>
+<text x="49" y="592" class="label">承座下表面定高度，托板从下面托住 PCB-B。</text>
+<text x="49" y="624" class="small">顶针弹力由板和托板传递。上舱重量交给外圈三点限位。</text>
+<text x="688" y="149" class="head">02　从下向上看托板</text><text x="1267" y="148" class="small" text-anchor="end">后侧 +Y 朝上</text>
+<g transform="translate(980 361)">
+<rect x="-238" y="-136" width="476" height="272" class="board"/>
+<path fill-rule="evenodd" class="holder" d="M-236.3 -134.3H236.3V134.3H-236.3Z M-136 -113.05H136V-56.95H-136Z M-136 -34H136V34H-136Z"/>
+<use href="#screw" x="-187" y="-85"/><use href="#screw" x="187" y="-85"/><use href="#screw" x="-187" y="85"/><use href="#screw" x="187" y="85"/>
+<use href="#wire" x="-102" y="-85"/><use href="#wire" x="-51" y="-85"/><use href="#wire" x="0" y="-85"/><use href="#wire" x="51" y="-85"/><use href="#wire" x="102" y="-85"/>
+<use href="#pad" x="-102"/><use href="#pad" x="-51"/><use href="#pad" x="0"/><use href="#pad" x="51"/><use href="#pad" x="102"/>
+<g fill="none" stroke="#ffd194" stroke-width="3" stroke-dasharray="5 3"><circle cx="-187" cy="0" r="15"/><rect x="164" y="-15" width="46" height="30" rx="15"/></g>
+<text y="91" text-anchor="middle" style="fill:#fff;font-size:17px">托板 27.8 × 15.8</text>
+</g>
+<text x="980" y="203" text-anchor="middle" class="label">PCB-B　28 × 16　/　四孔中心距 22 × 10</text>
+<text x="917" y="530" class="small" text-anchor="middle">上排为线束焊点，下排为五根针尾</text>
+<text x="688" y="582" class="hint">虚线为建议新增的定位结构，尚未开孔。</text>
+<text x="688" y="618" class="small">一圆孔配一长圆孔，靠定位柱控制横向偏移和转角。</text>
+<rect x="24" y="674" width="1272" height="104" rx="9" fill="#daece9"/>
+<text x="49" y="715" class="head">固定与定位分开</text>
+<text x="266" y="714">承座由三颗外圈螺钉固定到中筒。触点板单独夹紧，主板仅通过五根软线连接。</text>
+<text x="49" y="753" class="small">首样检查四颗螺钉锁紧后的板面挠曲、逐针工作高度和针尖落点。定位孔需与托板、承座和 PCB 同步校核。</text>
+</svg>

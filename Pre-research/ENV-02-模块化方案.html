@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENV-02 · 桌面通风自测仪｜模块化方案</title>
+<style>
+:root{--ink:#13393b;--soft:#486763;--g:#006d60;--line:#ceded8;--paper:#f6f7f3}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1140px;width:91%;margin:auto;padding-bottom:44px}
+header,.line,.choice,.inputs label,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{border-bottom:1px solid var(--line);padding:21px 0;font-size:14px}
+header b{font-size:20px;letter-spacing:1px}header span{margin-left:16px;color:var(--soft)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:1px solid #9bbcb3;border-radius:7px;background:transparent;padding:7px 15px;font-size:14px}
+button:hover{background:#e0ede6}a{color:var(--g);text-underline-offset:4px}
+.hero{padding:40px 0 26px}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(30px,4vw,50px);letter-spacing:-.02em;line-height:1.28;margin:8px 0 14px}
+h2{font-size:25px;line-height:1.45;margin-bottom:15px}h3{font-size:18px}p,figcaption,li{color:var(--soft)}
+.kicker{font:700 14px/1.5 Consolas,monospace;color:var(--g);letter-spacing:.8px}
+.layout{display:grid;grid-template-columns:1.35fr 1fr;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white}
+figure{padding:25px 30px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+svg{width:100%;height:auto;font-family:"Microsoft YaHei",sans-serif;display:block;margin:16px auto}
+figcaption,.small,footer{font-size:14px}.controls{background:#113d3c;color:white;padding:26px 29px}
+.controls p{color:#d4e9e3}.choice{padding:10px 0;border-bottom:1px solid #ffffff33;cursor:pointer;font-size:15px}
+.choice span{margin-right:auto}.choice input{accent-color:#87eab8;width:17px;height:17px;margin:0}.sum{display:block;font-size:41px;line-height:1.2;font-weight:650;color:#b7f8ce;margin:8px 0}
+section{margin-top:34px}section>p{margin:8px 0}
+.inputs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 20px;margin:15px 0}.inputs label{font-size:14px}
+.inputs input{width:82px;min-width:0;background:white;border:1px solid #bcd2c9;border-radius:6px;padding:5px 8px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.cols div{border-top:2px solid #a7c3bb;padding-top:14px}.cols div:first-child{border-color:var(--g)}
+.cols p{font-size:15px;margin-top:5px}.tip{background:#e4f0e9;border-left:4px solid #23836e;padding:15px 19px;margin:18px 0}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}th,td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e5ede8}td:first-child{font-weight:bold;width:20%}
+ol{padding-left:1.4em}li{padding:3px 0}strong{color:var(--ink)}footer{flex-wrap:wrap;border-top:1px solid var(--line);margin-top:28px;padding-top:18px;justify-content:flex-start}
+@media screen and (max-width:940px){.inputs{grid-template-columns:1fr 1fr}.layout{grid-template-columns:1fr 1fr}figure{padding:15px}}
+@media screen and (max-width:750px){.layout,.cols{grid-template-columns:1fr}.controls{padding:20px}header span{display:none}.hero{padding:24px 0}.inputs label{display:block}.inputs input{display:block;width:100%}.line{align-items:start}h2{font-size:22px}td,th{padding:8px 6px;font-size:14px}td:first-child{width:24%}.cols{gap:15px}svg{margin:10px auto}}
+@page{size:A4;margin:15mm}
+@media print{*{print-color-adjust:exact}body{background:#fff;font-size:10pt}main{width:100%;padding:0}header{padding:6px 0}.hero{padding:18px 0}button{display:none}.controls,figure{padding:14px}.controls p,.choice,figcaption,.small,footer,.inputs label,.cols p,td,th{font-size:9pt}.sum{font-size:23pt}.inputs{grid-template-columns:repeat(3,1fr)}.inputs input{width:56px;padding:2px}.inputs label{gap:4px}.cols{gap:12px}h3{font-size:12pt}h2{font-size:15pt;margin-bottom:8px}section{margin-top:18px}th,td{padding:8px}.tip{padding:9px;margin:12px 0}#design{break-before:page}}
+@media print{body{font-size:9.3pt;line-height:1.52}#design{padding-top:2px}#design~section{margin-top:12px}td,th{padding:6px}ol{margin:6px 0}footer{margin-top:10px;padding-top:8px}.cols p,.small,td,th,footer{font-size:8.8pt}h2{font-size:14pt}li{padding:2px 0}}
+</style></head>
+<body><main>
+<header><div><b>ENV-02</b><span>产品方案评审　/　V0.1</span></div><button onclick="window.print()">打印当前配置</button></header>
+<div class="hero"><div class="kicker">01　/　桌面通风自测仪</div>
+<h1>开窗或开新风后，房间有什么变化？</h1>
+<p>面向书房、居家办公和小会议室。基础款比较通风前后的 CO₂、温度和湿度。加装颗粒物侧舱后，还能判断通风时室内颗粒物有没有同步上升。</p></div>
+<div class="layout">
+<figure><div class="line"><b>主机与单侧扩展舱</b><span class="small">俯视 · 示意比例</span></div>
+<svg viewBox="0 0 580 302" role="img" aria-label="主机左侧为自然换气区，中间为主控，右侧连接可选颗粒物舱">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#c3d6ce"/></pattern><pattern id="vent" width="10" height="12" patternUnits="userSpaceOnUse"><rect x="2" width="5" height="12" rx="2.5" fill="#699c90"/></pattern></defs>
+<rect width="580" height="302" fill="url(#grid)"/>
+<g font-size="16" fill="#1c544e" text-anchor="middle">
+<rect x="10" y="47" width="337" height="210" rx="25" fill="#e4eeea" stroke="#85a69e" stroke-width="2"/>
+<path d="M259 46V23h27v23" fill="#50766d"/><text x="270" y="18">USB-C</text>
+<rect x="33" y="69" width="150" height="163" rx="13" fill="#fff" stroke="#83a69b"/>
+<rect x="58" y="88" width="99" height="12" fill="url(#vent)"/>
+<text x="108" y="137" font-size="20" font-weight="bold">CO₂ + 温湿度</text><text x="108" y="165" id="boardText">STCC4 + SHT40</text>
+<rect x="58" y="198" width="99" height="12" fill="url(#vent)"/>
+<path d="M198 80v142" stroke="#aac3b9" stroke-dasharray="5 5" stroke-width="2"/>
+<rect x="214" y="73" width="111" height="153" rx="13" fill="#165952"/>
+<g fill="white"><text x="269" y="130" font-size="20" font-weight="bold">主板</text><text x="269" y="160">BLE</text><text x="269" y="186">电源管理</text></g>
+<rect x="336" y="121" width="16" height="58" fill="#c0985e" rx="4"/>
+<path d="M353 150h41m-9-7 9 7-9 7" fill="none" stroke="#48776b" stroke-width="2"/>
+<g id="pod" opacity=".55"><rect id="podShell" x="400" y="47" width="170" height="210" rx="24" stroke="#197361" stroke-width="2" fill="#def5e9" stroke-dasharray="6 5"/>
+<rect x="435" y="66" width="100" height="12" fill="url(#vent)"/><rect x="435" y="222" width="100" height="12" fill="url(#vent)"/>
+<text x="485" y="111" font-size="20" font-weight="bold">颗粒物舱</text><text x="485" y="140">PM1 / 2.5 / 10</text>
+<path d="M440 199h90v-33h-90zm45 13v-58m-7 7 7-7 7 7" fill="none" stroke="#197361" stroke-width="2"/>
+<text x="485" y="30">排风 ↑</text><text x="485" y="285">进风 ↑</text></g>
+<text x="107" y="285">自然换气区</text><text x="270" y="285">主控区</text></g></svg>
+<figcaption id="config">主机单独使用，侧面接口装保护盖。选配颗粒物舱后，主机与侧舱同步采样。</figcaption></figure>
+<div class="controls"><h3>选择样机配置</h3><p class="small">主机出厂装一块检测板，用户可加装侧舱。</p>
+<label class="choice"><input type="radio" name="type" id="basic" checked><span>热导板 · 通风趋势</span><b id="bPrice">¥99</b></label>
+<label class="choice"><input type="radio" name="type" id="optic"><span>光学板 · 对照验证</span><b id="oPrice">¥315</b></label>
+<label class="choice"><input type="checkbox" id="pm"><span>加装颗粒物侧舱</span><b id="pPrice">+ ¥235</b></label>
+<div style="margin-top:18px;font-size:14px">单台样机物料估算</div><output id="total" aria-live="polite" class="sum">¥199</output>
+<p id="math" class="small">公共部分 ¥100 + 检测板 ¥99</p></div></div>
+<section><div class="line"><h2>试算物料成本</h2><button id="reset">恢复初值</button></div>
+<p>可直接修改单价，单位为元。传感板参考零售价格，其余为暂定预算。总额未含电源适配器、运费、装配、标定、模具和研发费用。</p>
+<div class="inputs">
+<label>主控、电源与 PCB<input id="core" type="number" min="0" max="9999" step="any" value="45"></label><label>主机外壳<input id="case" type="number" min="0" max="9999" step="any" value="30"></label><label>连接器及保护<input id="port" type="number" min="0" max="9999" step="any" value="15"></label><label>线材与紧固件<input id="misc" type="number" min="0" max="9999" step="any" value="10"></label><label>热导检测板<input id="tc" type="number" min="0" max="9999" step="any" value="99"></label><label>光学检测板<input id="ir" type="number" min="0" max="9999" step="any" value="315"></label><label>PM 检测模块<input id="laser" type="number" min="0" max="9999" step="any" value="215"></label><label>侧壳、风道与转接<input id="duct" type="number" min="0" max="9999" step="any" value="20"></label>
+</div>
+<p class="small">参考零售价来自 DFRobot 的 <a href="https://mall.dfrobot.com.cn/category-346-0-0-0-0-21-sort_order-DESC-1.html">STCC4 板</a>、<a href="https://mall.dfrobot.com.cn/goods-3645.html">SCD41 板</a>和 <a href="https://mall.dfrobot.com.cn/goods-1113.html">PM 激光模块</a>。采购前按实际报价更新。配置与输入只在当前页面生效。</p>
+</section>
+<section id="design"><div class="kicker">02　/　设计取舍</div><h2>让用户按用途升级，主板只做一套</h2>
+<div class="cols">
+<div><h3>推荐 · 主机加一个侧舱</h3><p>CO₂ 和温湿度留在主机，侧舱独立进排风。加装后可以同时测通风和颗粒物。只需验证一个外部接口和一套锁紧结构。</p></div>
+<div><h3>成本优先 · 工厂选装</h3><p>同一主板和底壳，工厂按订单安装 PM 与匹配面盖。可省外部接口和侧壳，后期升级需要拆机。适合用户很少自行升级的情况。</p></div>
+<div><h3>多舱堆叠 · 暂缓</h3><p>可自由组合，但每层增加壳体、连接器和接触故障点。堆叠顺序也影响风道、热量和采光。等有多个明确的同时测量需求再评估。</p></div>
+</div>
+<p class="tip"><strong>首发只验证一个场景。</strong> 连接手机，保持测点固定，记录开窗前 10 分钟。点击“开窗”后继续记录 10 分钟，比较 CO₂ 均值、变化曲线及温湿度。装有侧舱时并排显示 PM2.5。缺测与预热单独标记，提供有效时长和 CSV。没有室外测点时，不推断污染来源。</p>
+</section>
+<section><h2>主机、检测板与侧舱的分工</h2>
+<table><thead><tr><th>部件</th><th>建议实现</th><th>为什么这样分</th></tr></thead><tbody>
+<tr><td>公共主板</td><td>Type-C 5 V 供电、BLE、一个主控。无屏、无实体按键、无电池。记录和分析交给手机或电脑。</td><td>扩展舱复用主控、电源和蓝牙。断连后不记录、不补传，适合主动测量。</td></tr>
+<tr><td>内部检测板</td><td>短线 I²C，按板型设计固定支架和通气面。热导与光学二选一，工厂写入板型和校准信息。</td><td>两种开发板机械尺寸与补偿条件不同，先验证各自结构。避免为每种芯片另做一台主机。</td></tr>
+<tr><td>外部 PM 舱</td><td>断电装卸。建议滑轨定位、螺钉固定、带防呆的 5 针接口。5 V、GND、主机 TX、主机 RX、ID。逻辑电平按模块核对。</td><td>上电读 ID 电阻，确认型号后开启限流电源，校验串口数据后展示 PM。未识别或故障时基础通道照常工作。</td></tr>
+<tr><td>结构空间</td><td>先按主机 110 × 80 × 55 mm、侧舱宽 60 mm 做样壳，组合宽约 170 mm。预留接头及风路空间。</td><td>沿用原先 200 × 100 × 100 mm 的空间目标。风口避开温湿度探头，尺寸待实物试装。</td></tr>
+</tbody></table></section>
+<section><h2>样机先回答三个问题</h2>
+<ol>
+<li><strong>热导方案够用吗？</strong> 用同一测点的独立光学参考仪，比较至少三次开窗与关窗过程，记录变化方向、响应滞后和偏差。STCC4 在数据手册规定条件下典型精度为 ±（100 ppm + 读数的 10%），在 1,000 ppm 处约 ±200 ppm。混合气体变化会干扰读数。若常见场景下趋势不可靠，换光学板。</li>
+<li><strong>用户能否读懂结果？</strong> 让 5 位目标用户独立完成记录、标记和前后对比。建议以至少 4 人能说清变化和缺测原因作为继续开发的初步条件。若用户更需要整夜无人记录，先复核连接模式。</li>
+<li><strong>侧舱值得独立销售吗？</strong> 先用外接样模块测试风扇启停对主机温湿度、CO₂ 和供电的影响。再确认用户是否愿按实际加价单独购买。若只在首次购买时选配，采用工厂选装。</li>
+</ol>
+<p class="small"><strong>保留其他方向。</strong> 照度、色温、频闪、RGB、红外、UVA 与噪声适合另做工位检测套件。振动、磁场和气压归入设备测量方向。VOC、甲醛、臭氧、CO 和烟雾继续保留在 ENV-01 方案中。ENV-02 首版不承担安全报警。</p></section>
+<footer>器件资料 <a href="https://wiki.dfrobot.com/sen0678/docs/24123">热导板与温湿度补偿</a><a href="https://sensirion.com/media/documents/6AED4B15/69295E41/CD_DS_STCC4_D1.pdf#page=3">STCC4 测量条件</a><a href="https://wiki.dfrobot.com/sen0177/docs/19653">PM 串口协议示例</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), fields=[...document.querySelectorAll('input')];
+const value=id=>el(id).valueAsNumber, money=x=>'¥'+x.toLocaleString('zh-CN',{maximumFractionDigits:2});
+function render(){
+ const pm=el('pm').checked, opt=el('optic').checked;
+ el('boardText').textContent=opt?'SCD41':'STCC4 + SHT40';
+ el('pod').setAttribute('opacity',pm?'1':'.55');
+ el('podShell').setAttribute('stroke-dasharray',pm?'none':'6 5');
+ el('config').textContent=pm?'已选 PM 舱。主机和侧舱同步测量，侧舱前进风、后排风。':'主机单独使用，侧面接口装保护盖。虚线部分为可选的颗粒物舱。';
+ const base=['core','case','port','misc'].reduce((s,k)=>s+value(k),0), add=value('laser')+value('duct'), sensor=value(opt?'ir':'tc');
+ const ok=fields.filter(i=>i.type==='number').every(i=>i.checkValidity()&&Number.isFinite(i.valueAsNumber));
+ for(const [id,price] of [['bPrice',value('tc')],['oPrice',value('ir')],['pPrice',add]]) el(id).textContent=ok?(id==='pPrice'?'+ ':'')+money(price):'—';
+ el('total').textContent=ok?money(base+sensor+(pm?add:0)):'—';
+ el('math').textContent=ok?'公共部分 '+money(base)+' + 检测板 '+money(sensor)+(pm?' + 侧舱 '+money(add):''):'请将各项单价填写在 0 至 9999 元之间。';
+}
+fields.forEach(i=>i.addEventListener('input',render));
+el('reset').onclick=()=>{for(const f of fields){if(f.type==='number')f.value=f.defaultValue;else f.checked=f.defaultChecked}render()};
+render();
+</script></body></html>

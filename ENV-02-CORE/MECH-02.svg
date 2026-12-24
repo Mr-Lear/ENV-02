@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>ENV-02 基座 PCB 与结构共用基准图</title>
+<desc>左侧为机壳与主板的等比例投影和触点孔位，右侧为传感器、供电接口与弹簧针工作高度的示意剖面。</desc>
+<style>
+text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:3.2px;fill:#173447}
+.h{font-size:4px;font-weight:bold}.s{font-size:2.85px}.c{text-anchor:middle}.r{text-anchor:end}
+.b{fill:#06756f;font-weight:bold}.o{fill:#a74b14;font-weight:bold}
+.axis{stroke:#8da2ac;stroke-width:.2;stroke-dasharray:4 1 .5 1;fill:none}
+.line{stroke:#365669;stroke-width:.3;fill:none}.dim{stroke:#365669;stroke-width:.26;fill:none;marker-start:url(#arr);marker-end:url(#arr)}
+.board{fill:#d4f0e9;stroke:#06756f;stroke-width:.3}.trial{stroke:#bd5c1c;stroke-width:.36;fill:none;stroke-dasharray:1.6 1}
+.metal{fill:#f6ce77;stroke:#825718;stroke-width:.25}
+</style>
+<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5.7" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#365669"/></marker></defs>
+<rect width="297" height="210" fill="white"/>
+<rect x="8" y="8" width="281" height="16" rx="1" fill="#153749"/>
+<text x="13" y="18.4" style="font-size:5.6px;fill:white;font-weight:bold">ENV-02   /   基座 PCB 与结构共用基准</text>
+<text x="284" y="18" class="r" style="fill:#d2f2eb">MECH-02　 ·　 EVT-A　 /　 评审草案 01　 /　 mm</text>
+<path class="line" d="M145 30V184M9 188H288" opacity=".35"/>
+<text x="11" y="34" class="h">01　顶视叠图　1∶1</text>
+<text x="138" y="34" class="r s">沿 −Z 看　·　坐标原点为圆柱轴心</text>
+<circle cx="73" cy="97" r="48" fill="#e2e9ee" stroke="#173447" stroke-width=".4"/>
+<circle cx="73" cy="97" r="46" fill="white" stroke="#8397a1" stroke-width=".2"/>
+<circle cx="73" cy="97" r="42" fill="#f2faf8" stroke="#06756f" stroke-dasharray="2 1" stroke-width=".35"/>
+<path d="M18 97H129M73 45V148" class="axis"/>
+<text x="73" y="43" class="c b">+Y　后侧</text><text x="73" y="152" class="c b">−Y　前侧</text>
+<text x="131" y="98">+X</text><text x="11" y="98">−X</text>
+<path d="M65 55V49H81V55M69 139V145H77V139" class="trial"/>
+<text x="73" y="62" class="c o">J301　电源入口</text>
+<text x="73" y="67" class="c s">核插入深度及包胶</text>
+<text x="73" y="133" class="c o">U52　前向光窗</text>
+<path d="M35 79A42 42 0 0 0 36 117M110 77A42 42 0 0 1 115 96M94 133A42 42 0 0 0 106 123" class="trial" style="stroke-width:1.4"/>
+<text x="45" y="87" class="c b">U201</text><text x="45" y="92" class="c s">天线候选区</text>
+<text x="99" y="85" class="c b">U51</text><text x="99" y="90" class="c s">侧壁通风</text>
+<text x="92" y="117" class="c b">MIC61</text><text x="92" y="122" class="c s">独立声道</text>
+<text x="73" y="80" class="c s">PCB-B 轴心投影</text>
+<path d="M67 95V86M79 95V86M67 88H79" class="line"/>
+<text x="73" y="85" class="c s">4 × 3</text>
+<g class="metal"><circle cx="67" cy="97" r="1.15"/><circle cx="70" cy="97" r="1.15"/><circle cx="73" cy="97" r="1.15"/><circle cx="76" cy="97" r="1.15"/><circle cx="79" cy="97" r="1.15"/></g>
+<g fill="white"><circle cx="67" cy="97" r=".5"/><circle cx="70" cy="97" r=".5"/><circle cx="73" cy="97" r=".5"/><circle cx="76" cy="97" r=".5"/><circle cx="79" cy="97" r=".5"/></g>
+<text x="65" y="103" class="r s">J701</text><text x="81" y="103" class="s">J705</text>
+<text x="73" y="111" class="c s">U53 靠近主板中心，避开支承</text>
+<path d="M25 101V160M121 101V160M25 158H121" class="line" style="stroke-width:.18"/>
+<path d="M25 158H121" class="dim"/><rect x="62" y="155.5" width="22" height="5" fill="white"/><text x="73" y="159" class="c">Ø96 外圆</text>
+<path d="M12 167H21" stroke="#06756f" stroke-width=".5" stroke-dasharray="2 1"/><text x="24" y="168">PCB-A 起排 Ø84，板边随开窗与天线调整</text>
+<rect x="12" y="172" width="9" height="3" fill="#e2e9ee"/><text x="24" y="175">壳壁暂取 2，圆板与内壁单侧名义间隙 4</text>
+<path d="M12 181H21" class="trial"/><text x="24" y="182">功能方位建议，虚线长度不代表开孔或禁布尺寸</text>
+<text x="152" y="34" class="h">02　前后剖面　/　主板高度联动</text>
+<text x="284" y="34" class="r s">示意 · 不按比例</text>
+<path d="M162 54V45H274V54 M162 66V96H274V66" fill="none" stroke="#93a6b1" stroke-width="2.6"/>
+<path d="M218 40V99" class="axis"/>
+<rect x="198" y="48" width="40" height="2" class="board"/>
+<text x="218" y="55" class="c s">PCB-B 由上盖独立支承</text>
+<rect x="167" y="64" width="102" height="2.5" class="board"/>
+<rect x="165" y="59" width="9" height="5" fill="#218f8a"/>
+<rect x="258" y="56" width="16" height="8" fill="#72909e"/>
+<path d="M163 61.5H153M274 60H285" class="trial"/>
+<text x="167" y="52" class="b">前光窗</text><text x="269" y="52" class="r b">后电源口</text>
+<text x="218" y="62" class="c b">PCB-A 顶面 Z_A 待定</text>
+<path d="M154 64H166M154 99H280M157 64V99" class="line"/>
+<path d="M157 64V99" class="dim"/>
+<text x="154" y="83" class="c" transform="rotate(-90 154 83)">Z_A</text>
+<rect x="166" y="97.3" width="12" height="1.7" fill="#385569"/><rect x="258" y="97.3" width="12" height="1.7" fill="#385569"/>
+<text x="218" y="75" class="c">光窗中心 = Z_A + 光轴相对板面高度</text>
+<text x="218" y="82" class="c">电源口中心 = Z_A + 插座中心相对板面高度</text>
+<text x="218" y="91" class="c s">同板同面时，两孔高度差由器件决定</text>
+<text x="218" y="104" class="c s">脚垫支承面 Z = 0　·　含脚垫总高目标 65，针尖包络待核</text>
+<path d="M152 110H285" class="line" opacity=".35"/>
+<text x="152" y="119" class="h">03　单针剖面　/　独立限位</text><text x="284" y="119" class="r s">示意 · 不按比例</text>
+<rect x="154" y="127" width="40" height="4" class="board"/><rect x="168" y="131" width="12" height="1" class="metal"/>
+<rect x="154" y="158" width="40" height="3" class="board"/>
+<path d="M172 143V134Q174 130 176 134V143Z" class="metal"/>
+<path d="M170 142H178V158H176V164H172V158H170Z" class="metal"/>
+<path d="M181 132H205M194 158H205" class="line"/>
+<path d="M202 132V158" class="dim"/>
+<text x="208" y="133" class="b">上舱平触片接触面</text>
+<text x="208" y="145" class="o" style="font-size:4.6px">5.20 ± 0.10</text>
+<text x="208" y="151" class="s">锁合后逐针测量，计入倾斜与挠曲</text>
+<text x="208" y="159" class="b">下舱 PCB-B 针座安装面</text>
+<text x="152" y="172">名义自由高度 6.00，压缩 0.80。轴向载荷由托架与外壳闭合。</text>
+<text x="152" y="179">偏心键先导向，三点硬限位控制高度。禁止针尖带压滑转。</text>
+<text x="11" y="197" class="s">A4 横向　·　按实际大小打印　·　左图用于比对包络，禁止直接用于加工</text>
+<path d="M222 193V198M222 196H272M247 194V198M272 193V198" class="line"/>
+<text x="247" y="202" class="c s">校准线 50 mm</text>
+</svg>

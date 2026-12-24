@@ -1,0 +1,191 @@
+{
+  "cap": [],
+  "module": [],
+  "poses": [
+    {
+      "deg_from_lock": 20,
+      "lift": 6.1,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 5,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 4,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 3,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 2,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 1,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 0.5,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 0.2,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 20,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 18,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 16,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 14,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 12,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 10,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 8,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 6,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 4,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 2,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 1.5,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 1,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 0.75,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 0.5,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 0.25,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 0.1,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    },
+    {
+      "deg_from_lock": 0,
+      "lift": 0,
+      "cap_mm3": 0,
+      "collar_mm3": 0,
+      "stationary_mm3": 0
+    }
+  ],
+  "axial_lift_mm": {
+    "ear_to_roof": 0.1,
+    "core_to_collar": 0.1,
+    "max_before_tolerances": 0.2,
+    "contact_compression_seated": 0.8,
+    "remaining_after_lift": 0.6
+  },
+  "vertical_blocking_mm3_at_lift_1_locked": 33.1729,
+  "wrong_index_120_mm3": 9.4141,
+  "wrong_index_240_mm3": 9.4141
+}

@@ -1,0 +1,21 @@
+<section class="wrap" id="watch">
+<div class="eyebrow">现场 01　/　远程值守模拟</div>
+<h2>绿灯还亮着，风扇还在转吗？</h2>
+<p class="sub">实验室正在做整夜老化测试。切换观察方式，回看凌晨的同一段记录。图中是工位外部视角的概念静帧，读数与提醒均为模拟。</p>
+<div class="monitor">
+<div class="line mhead"><b><i class="led"></i> A03　老化台</b><div id="views"><button data-view="pic">只看画面</button><button data-view="all">画面＋传感</button><button data-view="data">无摄像头</button></div></div>
+<div class="split">
+<div class="snapshot"><img src="@@watch@@" alt="外部机位拍摄的示意图，分段供电的传感塔旁，测试机箱绿灯仍亮"><div id="masked" hidden><i>◉</i><b>仅保留传感数据</b><span>无照片 · 无原始录音</span></div><span id="stamp"></span><b id="ledTag">指示灯亮</b></div>
+<div class="readout"><div class="line"><strong id="watchClock"></strong><small id="state"></small></div><div id="signals"></div><p id="watchHint"></p></div>
+</div>
+<div class="scrub"><button id="run">▶ 回放</button><input type="range" id="minute" min="0" max="20" value="14" aria-label="巡检回放时刻"><button id="jump">定位提醒</button></div>
+<div id="moments"></div>
+</div>
+<div class="handoff"><div><small id="inbox"></small><h3 id="alertTitle"></h3><p id="action"></p></div><div><button class="primary" id="ack"></button><button id="exportIncident">下载交接记录 ↓</button></div></div>
+<div class="routes">
+<div><strong>出门后，谁在留意？</strong><p>计划由常在线的接收端按工位建立基线。台面振动与声级连续两分钟一起下降，合并成一条提醒。一次碰撞只留记录。断连则标为缺测。</p></div>
+<div><strong>不方便装摄像头呢？</strong><p>基座就能监测振动、声级与温湿度。涉密工位可只传数值。选配视觉舱时，授权后才关联事件快照，手机端可按时间回看。</p></div>
+<div><strong>第二天如何交接？</strong><p>用事件时间、变化前后读数和复核状态交班。温度探头需要接触机壳，基座应固定在同一刚性台面。任何单项变化都不能直接确诊故障。</p></div>
+</div><button id="loadWatch" class="primary">装配这套值守方案 ↗</button>
+<small class="watchfoot">本页模拟接收端交互，不连接设备、不发真实通知。远程访问需要网络、授权服务及持续在线的采集端。</small>
+</section>

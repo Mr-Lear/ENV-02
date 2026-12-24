@@ -1,0 +1,29 @@
+{
+  "file": "CORE-A03-Gerber.zip",
+  "sha256": "1d114843d463273a5a1d0517a81258ec15f363c443fd9583b7f8e9d0909d7b44",
+  "tool": "Gerbonara + Shapely, independent Gerber/Excellon readback",
+  "board_bounds_mm": [
+    9.208631,
+    5.2,
+    92.0,
+    94.8
+  ],
+  "plated_drill_or_slot": 156,
+  "npth": 7,
+  "connected_groups_including_isolated_nc": 80,
+  "logical_pins_on_A": 302,
+  "physical_pad_centres": 310,
+  "shorts_or_opens_by_pad_map": [],
+  "copper_min_gap_mm_by_distinct_group": {
+    "GTL": 0.14986,
+    "G1": 0.17269,
+    "G2": 0.17269,
+    "GBL": 0.15
+  },
+  "min_edge_to_copper_mm": 0.4,
+  "paste_outside_copper_mm2": 0.0,
+  "paste_outside_mask_openings_mm2": 0.0,
+  "paste_drill_gap_mm": 0.2498,
+  "CPL_BOM_pinmap_match": 82,
+  "limits": "2D CAM geometry only. Not DFM approval, assembly rotation sign-off, impedance or physical testing."
+}

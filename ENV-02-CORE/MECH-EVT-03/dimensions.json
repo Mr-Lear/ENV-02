@@ -1,0 +1,15 @@
+{
+  "diameter": 96,
+  "wall": 2,
+  "seat_z": 58,
+  "cap_height": 7,
+  "stop_radius": 29,
+  "board_A_top": 34,
+  "board_A_thickness": 1.6,
+  "board_A_diameter": 84,
+  "board_B_thickness": 0.6,
+  "seat_to_B": 6.2,
+  "free_height": 6,
+  "working_height": 5.2,
+  "guide_clearance": 0.15
+}

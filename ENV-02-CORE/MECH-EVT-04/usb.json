@@ -1,0 +1,46 @@
+{
+  "12-6-R3": {
+    "M03": {
+      "overlap_mm3": 0.0,
+      "clear_mm": 0.5
+    },
+    "wide": {
+      "overlap_mm3": 0.0,
+      "clear_mm": 1.7
+    },
+    "mask_mm": 0.2
+  },
+  "14-8-R4": {
+    "M03": {
+      "overlap_mm3": 17.8048,
+      "clear_mm": 0.0
+    },
+    "wide": {
+      "overlap_mm3": 0.0,
+      "clear_mm": 0.7
+    },
+    "mask_mm": 0.2
+  },
+  "12-6-R1.5": {
+    "M03": {
+      "overlap_mm3": 0.0,
+      "clear_mm": 0.4189
+    },
+    "wide": {
+      "overlap_mm3": 0.0,
+      "clear_mm": 1.7
+    },
+    "mask_mm": 0.2
+  },
+  "14-8-R1.5": {
+    "M03": {
+      "overlap_mm3": 36.2229,
+      "clear_mm": 0.0
+    },
+    "wide": {
+      "overlap_mm3": 0.0,
+      "clear_mm": 0.7
+    },
+    "mask_mm": 0.2
+  }
+}

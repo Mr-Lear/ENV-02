@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ENV-02 重量与配重试算</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.7 "Microsoft YaHei",sans-serif;color:#17323e;background:#f3f5f5;margin:0}main{max-width:1080px;margin:auto;padding:30px 4%}article,section{background:white;border:1px solid #d9e3e2;border-radius:12px;margin-top:18px;padding:22px}header,.line,.stats{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}header{color:#14665d;letter-spacing:2px;font-size:14px}h1{font-size:30px;margin:20px 0 5px}h2{font-size:20px;margin:0 0 12px}p{margin:8px 0}strong,b{color:#076f62}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stats{margin:8px auto 16px}.stats>div{padding:12px 16px;border-radius:8px;background:#e7f2ee;flex:1;min-width:125px}output{display:block;font-size:24px;font-weight:600;color:#07584f}.small,small{font-size:14px;color:#526873}input,select,button{font:inherit;color:inherit;max-width:155px;padding:4px 8px;border:1px solid #b5c9cc;border-radius:5px;background:white}input{width:100px}button{cursor:pointer}label{display:flex;align-items:center;justify-content:space-between;margin:10px 0;gap:6px}table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:7px 3px;border-bottom:1px solid #e4ebeb;text-align:right}td:first-child,th:first-child{text-align:left}a{color:#176761}svg{display:block;width:100%;max-height:300px}.callout{background:#fff4df;padding:10px;border-radius:6px;font-size:15px}footer{font-size:13px;color:#536772;margin:18px 0}tr.selected{background:#e7f2ee}
+@media(max-width:780px){.grid{display:block}main{padding:16px 4%}article,section{padding:15px}th,td{font-size:13px}h1{font-size:25px}}
+</style>
+<main><header><strong>ENV-02　/　M06</strong><span>Ø96 × 32.5 mm　·　设计评审</span></header>
+<h1>基座需要多重？</h1>
+<p><strong>首样建议不配重，在底盖内侧保留 Ø42 × 4 mm。</strong> 当前结构约 148 g，先测线缆拖力与脚垫防滑效果，必要时测试 20 g 和 30 g 两档配重片。</p>
+<div class="grid">
+<article><h2>重量预算　·　含盖，不含线</h2>
+<table><tr><th>分项</th><th>中值 / g</th></tr>
+<tr><td>上部承座</td><td>60.8</td></tr>
+<tr><td>底盖、顶盖、中筒、托板等</td><td>55.0</td></tr>
+<tr><td>主板和触点板裸板</td><td>19.3</td></tr>
+<tr><td>电子件、焊料、内部线束和胶材</td><td>7.5</td></tr>
+<tr><td>14 枚螺钉</td><td>3.8</td></tr>
+<tr><td>脚垫、密封件和光窗</td><td>1.4</td></tr>
+<tr><th>按未舍入值合计</th><th>147.7</th></tr></table>
+<p class="small">核对带盖 STEP 的 64 个实体和 84 件 BOM。材料及装配低高假设合计约 134–161 g，未含改模和打印填充率变化。中心估算离桌面 18.3 mm。</p>
+</article>
+<article><h2>可选配重位置　·　底盖内侧</h2>
+<svg viewBox="0 0 430 276" xmlns="http://www.w3.org/2000/svg">
+<circle cx="137" cy="137" r="131" fill="#e2e9eb" stroke="#5d7983"/><circle cx="137" cy="137" r="108.6" fill="#fafbfc" stroke="#acc0c6"/>
+<g fill="#536b76" stroke="white" stroke-width="1.2"><circle cx="208" cy="73" r="9"/><circle cx="73" cy="66" r="9"/><circle cx="66" cy="201" r="9"/><circle cx="208" cy="201" r="9"/></g>
+<path d="M24 90V184" stroke="#d67e4c" stroke-width="6"/><path d="M178 226L194 258" stroke="#39988d" stroke-width="12"/>
+<circle cx="137" cy="137" r="57.3" stroke="#146c64" stroke-width="1.8" fill="none" stroke-dasharray="4 3"/>
+<circle cx="137" cy="137" r="54.6" fill="#e3bb7a" stroke="#a97139"/>
+<g text-anchor="middle" font-size="14" fill="#183540"><text x="137" y="133">Ø40 配重</text><text x="137" y="153">可选</text><text x="137" y="52">后 / USB</text></g>
+<path d="M188 109L266 74H292 M212 204L269 222H292" fill="none" stroke="#567080"/>
+<g font-size="14" fill="#264650"><text x="295" y="69">Ø42 预留区</text><text x="295" y="89">总高度 4 mm</text><text x="295" y="219">主板安装柱</text><text x="295" y="239">共四处</text><text x="290" y="137" fill="#984917">橙色　天线侧</text><text x="290" y="162" fill="#176f64">绿色　声道侧</text></g></svg>
+<p class="small">预留区从 Z3.2 至 Z7.2，距主板底面 3.0 mm。按 0.3 mm 胶层、3 mm 钢片、0.2 mm 绝缘膜试放，合计 3.5 mm。图中为位置示意，默认不装片。</p></article></div>
+<section><div class="line"><h2>稳定性试算</h2><button type="button" onclick="document.querySelector('form').reset();update()">恢复默认</button></div>
+<form oninput="update()" onchange="update()" onsubmit="return false"><div class="grid"><div>
+<label>承座减重假设<select id="relief"><option value="0">原模型</option><option value="0.4">承座减重 40%</option></select></label>
+<label>Ø40 钢片厚度<select id="plate"><option value="0">不装</option><option value="2">2 mm</option><option value="3">3 mm</option></select></label>
+<label>脚垫静摩擦系数 μ<input id="mu" type="number" step="0.05" min="0.05" max="2" value="0.4"></label>
+<label>水平受力位置<select id="point"><option value="usb">Type-C 中心</option><option value="top">当前整机顶端</option></select></label>
+</div><div>
+<label>上舱数量<select id="number"><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
+<label>每舱质量 / g<input id="upmass" type="number" min="1" max="1000" value="60"></label>
+<label>每舱增加高度 / mm<input id="height" type="number" min="5" max="200" value="30"></label>
+<label>水平推力或拉力 / N<input id="force" type="number" min="0" max="50" step="0.05" value="0.5"></label>
+</div></div></form>
+<div class="stats"><div>总质量<output id="m"></output></div><div>重心高度<output id="z"></output></div><div>起滑力<output id="slide"></output></div><div>倾覆力<output id="tip"></output></div></div>
+<p class="callout" id="verdict"></p>
+<table><thead><tr><th>配重片</th><th>总重 g</th><th>重心 mm</th><th>起滑 N</th><th>倾覆 N</th></tr></thead><tbody id="details"></tbody></table>
+<p class="small">在水平桌面、静态水平力、无偏载条件下，起滑力 = μ × 总重力，倾覆力 = 总重力 × 有效支承半径 ÷ 施力高度。脚垫外半径 39 mm，考虑约 1 mm 的重心偏移取 38 mm。两者取小值判断先发生哪种运动。固定高度的水平拉力下，降低重心本身不会提高此处的倾覆阈值。倾斜、加速度和冲击需另测。</p>
+<p class="small">上舱假设同轴等重，按从 29 mm 锁合面开始逐舱堆高计算，原顶盖移至最上层。默认的摩擦系数、上舱、水平力与承座减重比例均为演算假设。配重仅算钢片，胶层质量未单列。承座减重时假设其质心不动。</p></section>
+<section><h2>如何决定是否装片</h2>
+<p>① 先称量实际样机，重点记录承座、两块贴装板和整机重量。预期量产承座改为薄壁加筋后要重新算重心。</p>
+<p>② 在玻璃、木桌和光滑贴面上测起滑力。水平缓拉接近桌面的底部，起滑力除以整机重力即可估算 μ。再按实际走线、弯折和供电线最硬的情况测持续拖力。若拖力接近起滑力，先更换高抓地力脚垫或软线。</p>
+<p>③ 在最重及最高组合上做顶部侧推、倾斜与偏载试验。对比三档重量，优先选能通过实际工况的最轻方案。加金属片后复测蓝牙、磁力计扩展舱、IMU、麦克风与防松异响。配重片必须绝缘、固定并防脱落。</p></section>
+<footer>材料计算采用 <a href="https://solutions.covestro.com/en/products/bayblend/bayblend-t65-xf_000000000006563805?SelectedCountry=US">PC+ABS 1.13 g/cm³</a>、<a href="https://thegundcompany.com/wp-content/uploads/2023/01/NEMA-FR4-EPGC-202-from-The-Gund-Co.pdf">FR-4 1.85 g/cm³</a> 与 <a href="https://www.fagersta.marcegaglia.com/wp-content/uploads/2023/07/304-R350.19-ENG-2025-Edition-1.pdf">304 钢 7.9 g/cm³</a>。PCB 按基材和假设保留铜量分体积计算。模组预算参考 <a href="https://www.tme.com/us/en-us/details/esp32s3-wrm1-8/iot-wifi-bluetooth-modules/espressif/esp32-s3-wroom-1-n8/">TME 标示毛重</a>，电子件与装配仍为估计。</footer>
+<script>
+const el=id=>document.getElementById(id), val=id=>Number(el(id).value)
+function update(){
+const n=val('number'),h=val('height'),u=val('upmass'),mu=val('mu'),loss=60.7604*val('relief'),arm=el('point').value=='usb'?13.5:32.5+n*h;
+let table=''
+for(const t of [0,2,3]){
+const w=Math.PI*20*20*t*0.0079,M=147.731+w-loss+n*u,z=(147.731*18.34157-loss*24.4+w*(3.5+t/2)+n*u*(29+n*h/2)+20.1492*n*h)/M
+const g=M*.00981,s=g*mu,f=g*38/arm,selected=t===val('plate')
+table+='<tr class="'+(selected?'selected':'')+'"><td>'+(t?t+' mm / +'+w.toFixed(1)+' g':'不装')+'</td><td>'+M.toFixed(1)+'</td><td>'+z.toFixed(1)+'</td><td>'+s.toFixed(2)+'</td><td>'+f.toFixed(2)+'</td></tr>'
+if(selected){
+el('m').textContent=M.toFixed(1)+' g'
+el('z').textContent=z.toFixed(1)+' mm'
+el('slide').textContent=s.toFixed(2)+' N'
+el('tip').textContent=f.toFixed(2)+' N'
+el('verdict').textContent='按当前输入，'+(s<f?'更可能先滑动':'更可能先倾覆')+'。水平力 '+val('force').toFixed(2)+' N '+(val('force')>=Math.min(s,f)?'已达到或超过':'低于')+'理论临界值 '+Math.min(s,f).toFixed(2)+' N。实际请留余量。'
+}}
+el('details').innerHTML=table
+}
+update()
+</script></main></html>
