@@ -1,0 +1,90 @@
+{
+  "name": "ENV02-CORE-A07",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-25 17:44:45",
+  "updated_at": "2026-12-25 17:44:45",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "A07 R1 Multisensor BLE, 4L, 1.6mm, review build",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "4e5bcefb7d8cfe4d": {
+        "uuid": "4e5bcefb7d8cfe4d",
+        "title": "A07",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "f2168b77d1b999ee": {
+        "uuid": "f2168b77d1b999ee",
+        "version": "1798191884817",
+        "updateTime": 1798191884817,
+        "source": "",
+        "name": "Core",
+        "board": "4e5bcefb7d8cfe4d"
+      }
+    },
+    "sheets": {
+      "a5cd25792497c2ac": {
+        "uuid": "a5cd25792497c2ac",
+        "version": "1798191884817",
+        "updateTime": 1798191884817,
+        "source": "",
+        "title": "P1",
+        "schematic_uuid": "f2168b77d1b999ee",
+        "zIndex": 1
+      }
+    },
+    "pcbs": {
+      "a1375d255087db2e": {
+        "uuid": "a1375d255087db2e",
+        "version": "1798191884817",
+        "updateTime": 1798191884817,
+        "source": "",
+        "title": "Main",
+        "board": "4e5bcefb7d8cfe4d",
+        "parent_uuid": ""
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

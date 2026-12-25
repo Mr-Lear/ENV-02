@@ -1,0 +1,19 @@
+{
+  "A_studs": true,
+  "A_standoff_copper_clear": true,
+  "A_rail_clear": true,
+  "A_mic": true,
+  "A_U52_outward": true,
+  "A_U51_U201": true,
+  "A_USB_opening": true,
+  "A_wire": true,
+  "B_pins_and_wires": true,
+  "B_mounts": true,
+  "B_outline": true,
+  "A_gerber_NPTH": true,
+  "A_USB_slots": true,
+  "A_wire_holes": true,
+  "A_J201_PTH": true,
+  "A_outline_geometry": true,
+  "A_CPL_ref_centers": true
+}

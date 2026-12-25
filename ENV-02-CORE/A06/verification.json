@@ -1,0 +1,19 @@
+{
+  "revision": "A06",
+  "status": "engineering review only",
+  "components": 23,
+  "fit_per_board": 22,
+  "lines": 13,
+  "logic_pins": 86,
+  "physical_pads": 95,
+  "vias": 34,
+  "tracks": 124,
+  "schematic_pcb": "match",
+  "pcb_cpl": "match",
+  "lib_pin_vs_pad": "match",
+  "eda_drc": "pending",
+  "jlc_dfm": "pending",
+  "coupon": "unconfirmed",
+  "price": "not quoted",
+  "hardware": "untested"
+}

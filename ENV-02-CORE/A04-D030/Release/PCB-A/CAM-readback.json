@@ -1,0 +1,77 @@
+{
+  "file": "CORE-A04-D030-Gerber.zip",
+  "sha256": "05213a776c5a03090d3190a33da26b85b87d1b59b1fde819e06f9c4cdfe75598",
+  "tool": "Gerbonara + Shapely, independent Gerber/Excellon readback",
+  "board_bounds_mm": [
+    9.208631,
+    5.2,
+    92.0,
+    94.8
+  ],
+  "plated_drill_or_slot": 162,
+  "npth": 7,
+  "connected_groups_including_isolated_nc": 80,
+  "logical_pins_on_A": 302,
+  "physical_pad_centres": 310,
+  "shorts_or_opens_by_pad_map": [],
+  "copper_min_gap_mm_by_distinct_group": {
+    "GTL": 0.14986,
+    "G1": 0.17269,
+    "G2": 0.17269,
+    "GBL": 0.15
+  },
+  "min_edge_to_copper_mm": 0.4,
+  "paste_outside_copper_mm2": 0.0,
+  "paste_outside_mask_openings_mm2": 0.0,
+  "paste_drill_gap_mm": 0.2498,
+  "CPL_BOM_pinmap_match": 82,
+  "limits": "2D CAM geometry only. Not DFM approval, assembly rotation sign-off, impedance or physical testing.",
+  "J201": [
+    {
+      "pin": 1,
+      "net": "GND",
+      "x": 21.0,
+      "y": 65.5
+    },
+    {
+      "pin": 2,
+      "net": "3V3",
+      "x": 23.54,
+      "y": 65.5
+    },
+    {
+      "pin": 3,
+      "net": "TX0_PAD",
+      "x": 26.08,
+      "y": 65.5
+    },
+    {
+      "pin": 4,
+      "net": "U0RXD",
+      "x": 28.62,
+      "y": 65.5
+    },
+    {
+      "pin": 5,
+      "net": "BOOT",
+      "x": 31.16,
+      "y": 65.5
+    },
+    {
+      "pin": 6,
+      "net": "MCU_EN",
+      "x": 33.7,
+      "y": 65.5
+    }
+  ],
+  "pitch_mm": 2.54,
+  "PTH_diameter_mm": 1.0,
+  "pad_mm": 1.8,
+  "mask_mm": 1.88,
+  "J201_min_silk_to_mask_mm": 0.265,
+  "J201_paste": false,
+  "vias_D030": 147,
+  "min_web": 0.3671619249397175,
+  "via_to_paste": 0.2669999999999817,
+  "annular_ring_nominal_mm": 0.1
+}

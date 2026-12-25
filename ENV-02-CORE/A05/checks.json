@@ -1,0 +1,71 @@
+{
+  "status": "Engineering sample / pending JLC DFM, coupon and assembly preview",
+  "project": "ENV02-CORE-A05",
+  "board": "Board2",
+  "schematic": "Schematic2",
+  "pcb": "PCB2",
+  "editor": "JLCEDA Pro 4.1.128",
+  "editor_drc": {
+    "sch_items": 0,
+    "pcb_items": 0,
+    "schematic_logical_pins": 302,
+    "net_mismatches": 0
+  },
+  "standalone_file_warning": "P5.esch2 COMPANION_MISSING during standalone validation",
+  "native_component_count": 107,
+  "layers": [
+    "GTL",
+    "G1 GND",
+    "G2 3V3",
+    "GBL"
+  ],
+  "width_mm": 82.7914,
+  "height_mm": 89.6,
+  "outline_max_delta_mm": 0.0,
+  "cam": {
+    "probe_locations": 313,
+    "nets": 56,
+    "NC": 24,
+    "opens": 0,
+    "shorts": 0,
+    "via_count": 152,
+    "via_drill_mm": 0.3,
+    "plated_round": 163,
+    "plated_slots": 4,
+    "NPTH": 7,
+    "min_measured_island_gap_mm": 0.15678,
+    "edge_to_copper_mm": [
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "exposed_copper_both_sides_mm2": 320.45,
+    "exposed_percent_vs_one_side": 5.8568,
+    "stencil_windows": 272,
+    "stencil_to_drills_mm": 0.25007,
+    "paste_outside_mask_mm2": 0,
+    "paste_outside_copper_mm2": 0.000349,
+    "silk_over_mask_openings_mm2": 0
+  },
+  "smt": {
+    "stock_codes": 43,
+    "fitted_each": 82,
+    "side": "Top",
+    "U201_center_offset_mm": [
+      -3.75,
+      0
+    ]
+  },
+  "sha256": {
+    "A05-Gerber.zip": "b2203e682add67f45165d48a5b202f1185cb647a06ff692007c39f5566be785d",
+    "A05-BOM.csv": "b9fb14b532e18f7e4b837ed42cb20abfa0e4e0f2ffdb250090b89369fb9117be",
+    "A05-CPL.csv": "069a1d0a5f256c0e99cec917e01ae99679105c3bd1d34d939f1b659deaa1858c",
+    "PCB2.epcb2": "1d1892417ef38b42f49db4e8e87ff641cd97b7a7f92b3ac476b4a065c7ffd9f1",
+    "P1.esch2": "07050ad7299fbcb7b635cca890da732ca6404876c4dc2d0c211551707fd87820",
+    "P2.esch2": "ec64fec21d90c1d26eb7aa02ad0e51fc409b85286f1b0405cc4c1d063936efa4",
+    "P3.esch2": "2cdec39a991d7d3fefac673cc2f77f520d8f5a006e088da58be8ad6978f996e2",
+    "P4.esch2": "fd66c62c0c6916904c02f6694bf8045c799843875c926bb01066318c9fc38ce7",
+    "P5.esch2": "89fd5e195bcbb579f5b0524f821043958964f1ca1ad10030e98c9773e44dc687"
+  }
+}

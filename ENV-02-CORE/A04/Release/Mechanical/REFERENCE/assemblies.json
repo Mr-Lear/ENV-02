@@ -1,0 +1,20 @@
+{
+  "M11-Base": {
+    "solids": 75,
+    "intersections_mm3": []
+  },
+  "M11-Stack": {
+    "solids": 83,
+    "intersections_mm3": []
+  },
+  "J201_fixture_open_deck": {
+    "dimensions_xy_mm": [
+      16.5,
+      4
+    ],
+    "intersections": []
+  },
+  "lift_1": [],
+  "lift_2": [],
+  "lift_3": []
+}

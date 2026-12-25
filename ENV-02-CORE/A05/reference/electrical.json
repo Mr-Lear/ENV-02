@@ -1,0 +1,2066 @@
+{
+  "J301": {
+    "sheet": "1",
+    "part": "TYPE-C-31-M-12",
+    "lcsc": "C165948",
+    "fit": "YES",
+    "pins": {
+      "A4B9": [
+        "VBUS",
+        "VBUS_RAW"
+      ],
+      "B4A9": [
+        "VBUS",
+        "VBUS_RAW"
+      ],
+      "A5": [
+        "CC1",
+        "CC1"
+      ],
+      "B5": [
+        "CC2",
+        "CC2"
+      ],
+      "A6": [
+        "D+",
+        "USB_DP"
+      ],
+      "A7": [
+        "D-",
+        "USB_DM"
+      ],
+      "B6": [
+        "D+",
+        "USB_DP"
+      ],
+      "B7": [
+        "D-",
+        "USB_DM"
+      ],
+      "A1B12": [
+        "GND",
+        "GND"
+      ],
+      "B1A12": [
+        "GND",
+        "GND"
+      ],
+      "1": [
+        "SH1",
+        "GND"
+      ],
+      "2": [
+        "SH2",
+        "GND"
+      ],
+      "3": [
+        "SH3",
+        "GND"
+      ],
+      "4": [
+        "SH4",
+        "GND"
+      ],
+      "A8": [
+        "SBU1",
+        "NC"
+      ],
+      "B8": [
+        "SBU2",
+        "NC"
+      ]
+    }
+  },
+  "U301": {
+    "sheet": "1",
+    "part": "TPS259470LRPWR",
+    "lcsc": "C3662793",
+    "fit": "YES",
+    "pins": {
+      "5": [
+        "IN",
+        "VBUS_RAW"
+      ],
+      "1": [
+        "EN/UVLO",
+        "UV_SET"
+      ],
+      "2": [
+        "OVLO",
+        "OV_SET"
+      ],
+      "3": [
+        "AUXOFF",
+        "NC"
+      ],
+      "10": [
+        "ITIMER",
+        "NC"
+      ],
+      "6": [
+        "OUT",
+        "SYS_5V"
+      ],
+      "4": [
+        "FLT_N",
+        "IN_FLT_N"
+      ],
+      "7": [
+        "DVDT",
+        "DVDT"
+      ],
+      "9": [
+        "ILM",
+        "ILM"
+      ],
+      "8": [
+        "GND",
+        "GND"
+      ]
+    }
+  },
+  "TP301": {
+    "sheet": "1",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "VBUS_RAW"
+      ]
+    }
+  },
+  "TP302": {
+    "sheet": "1",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "SYS_5V"
+      ]
+    }
+  },
+  "R309": {
+    "sheet": "1",
+    "part": "RT0603BRD0710KL",
+    "lcsc": "C95204",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "IN_FLT_N"
+      ]
+    }
+  },
+  "TP303": {
+    "sheet": "1",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "IN_FLT_N"
+      ]
+    }
+  },
+  "D302": {
+    "sheet": "1",
+    "part": "SMAJ12A",
+    "lcsc": "C148213",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "K",
+        "VBUS_RAW"
+      ],
+      "2": [
+        "A",
+        "GND"
+      ]
+    }
+  },
+  "C301": {
+    "sheet": "1",
+    "part": "CL10A105KA8NNNC",
+    "lcsc": "C5673",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "VBUS_RAW"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C302": {
+    "sheet": "1",
+    "part": "CL10B104KB8NNNC",
+    "lcsc": "C1591",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "VBUS_RAW"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C303": {
+    "sheet": "1",
+    "part": "CL10B222KB8NNNC",
+    "lcsc": "C16033",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "DVDT"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R310": {
+    "sheet": "1",
+    "part": "0603WAF1331T5E",
+    "lcsc": "C22838",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "ILM"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "D301": {
+    "sheet": "1",
+    "part": "TPD1E10B06DPYR",
+    "lcsc": "C48260",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC1"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R301": {
+    "sheet": "1",
+    "part": "0603WAF5101T5E",
+    "lcsc": "C23186",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC1"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R311": {
+    "sheet": "1",
+    "part": "RT0603BRD07100KL",
+    "lcsc": "C122538",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC1"
+      ],
+      "2": [
+        "2",
+        "CC1_SENSE"
+      ]
+    }
+  },
+  "R312": {
+    "sheet": "1",
+    "part": "RT0603BRD07100KL",
+    "lcsc": "C122538",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC1_SENSE"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C304": {
+    "sheet": "1",
+    "part": "CL10B103KB8NNNC",
+    "lcsc": "C1589",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC1_SENSE"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "D303": {
+    "sheet": "1",
+    "part": "TPD1E10B06DPYR",
+    "lcsc": "C48260",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC2"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R302": {
+    "sheet": "1",
+    "part": "0603WAF5101T5E",
+    "lcsc": "C23186",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC2"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R313": {
+    "sheet": "1",
+    "part": "RT0603BRD07100KL",
+    "lcsc": "C122538",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC2"
+      ],
+      "2": [
+        "2",
+        "CC2_SENSE"
+      ]
+    }
+  },
+  "R314": {
+    "sheet": "1",
+    "part": "RT0603BRD07100KL",
+    "lcsc": "C122538",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC2_SENSE"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C305": {
+    "sheet": "1",
+    "part": "CL10B103KB8NNNC",
+    "lcsc": "C1589",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "CC2_SENSE"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R315": {
+    "sheet": "1",
+    "part": "RT0603BRD0720KL",
+    "lcsc": "C723637",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "SYS_5V"
+      ],
+      "2": [
+        "2",
+        "SYS_5V_SENSE"
+      ]
+    }
+  },
+  "R316": {
+    "sheet": "1",
+    "part": "RT0603BRD0710KL",
+    "lcsc": "C95204",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "SYS_5V_SENSE"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C306": {
+    "sheet": "1",
+    "part": "CL10B104KB8NNNC",
+    "lcsc": "C1591",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "SYS_5V_SENSE"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R305": {
+    "sheet": "1",
+    "part": "RT0603BRD0726K7L",
+    "lcsc": "C728587",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "VBUS_RAW"
+      ],
+      "2": [
+        "2",
+        "UV_SET"
+      ]
+    }
+  },
+  "R306": {
+    "sheet": "1",
+    "part": "RT0603BRD0710KL",
+    "lcsc": "C95204",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "UV_SET"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R307": {
+    "sheet": "1",
+    "part": "RT0603BRD0736K5L",
+    "lcsc": "C861352",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "VBUS_RAW"
+      ],
+      "2": [
+        "2",
+        "OV_SET"
+      ]
+    }
+  },
+  "R308": {
+    "sheet": "1",
+    "part": "RT0603BRD0710KL",
+    "lcsc": "C95204",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "OV_SET"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "U401": {
+    "sheet": "2",
+    "part": "AP62250WU-7",
+    "lcsc": "C5184228",
+    "fit": "YES",
+    "pins": {
+      "3": [
+        "VIN",
+        "BUCK_IN"
+      ],
+      "5": [
+        "EN",
+        "BUCK_EN"
+      ],
+      "1": [
+        "GND",
+        "GND"
+      ],
+      "6": [
+        "BST",
+        "BST"
+      ],
+      "2": [
+        "SW",
+        "SW"
+      ],
+      "4": [
+        "FB",
+        "FB"
+      ]
+    }
+  },
+  "SJ301": {
+    "sheet": "2",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "1",
+        "SYS_5V"
+      ],
+      "2": [
+        "2",
+        "BUCK_IN"
+      ]
+    }
+  },
+  "C401": {
+    "sheet": "2",
+    "part": "CL31A106KOHNNNE",
+    "lcsc": "C1849",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "BUCK_IN"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C402": {
+    "sheet": "2",
+    "part": "CL10B104KB8NNNC",
+    "lcsc": "C1591",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "BUCK_IN"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C403": {
+    "sheet": "2",
+    "part": "CL10B104KB8NNNC",
+    "lcsc": "C1591",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "BST"
+      ],
+      "2": [
+        "2",
+        "SW"
+      ]
+    }
+  },
+  "L401": {
+    "sheet": "2",
+    "part": "MWSA0603S-2R2MT",
+    "lcsc": "C408445",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "SW"
+      ],
+      "2": [
+        "2",
+        "3V3_REG"
+      ]
+    }
+  },
+  "SJ201": {
+    "sheet": "2",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "1",
+        "3V3_REG"
+      ],
+      "2": [
+        "2",
+        "3V3"
+      ]
+    }
+  },
+  "C404": {
+    "sheet": "2",
+    "part": "CL31A226KPHNNNE",
+    "lcsc": "C5672",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3_REG"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C405": {
+    "sheet": "2",
+    "part": "CL31A226KPHNNNE",
+    "lcsc": "C5672",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3_REG"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R401": {
+    "sheet": "2",
+    "part": "RT0603BRD0731K6L",
+    "lcsc": "C705766",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "FB"
+      ],
+      "2": [
+        "2",
+        "3V3_REG"
+      ]
+    }
+  },
+  "R402": {
+    "sheet": "2",
+    "part": "RT0603BRD0710KL",
+    "lcsc": "C95204",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "GND"
+      ],
+      "2": [
+        "2",
+        "FB"
+      ]
+    }
+  },
+  "TP401": {
+    "sheet": "2",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "BUCK_EN"
+      ]
+    }
+  },
+  "TP402": {
+    "sheet": "2",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "3V3_REG"
+      ]
+    }
+  },
+  "U201": {
+    "sheet": "2",
+    "part": "ESP32-S3-WROOM-1-N8",
+    "lcsc": "C2913198",
+    "fit": "YES",
+    "pins": {
+      "2": [
+        "3V3",
+        "3V3"
+      ],
+      "3": [
+        "EN",
+        "MCU_EN"
+      ],
+      "27": [
+        "IO0",
+        "BOOT"
+      ],
+      "16": [
+        "IO46",
+        "STRAP46"
+      ],
+      "26": [
+        "IO45",
+        "STRAP45"
+      ],
+      "37": [
+        "TXD0",
+        "U0TXD"
+      ],
+      "36": [
+        "RXD0",
+        "U0RXD"
+      ],
+      "39": [
+        "IO1",
+        "CC1_SENSE"
+      ],
+      "38": [
+        "IO2",
+        "CC2_SENSE"
+      ],
+      "7": [
+        "IO7",
+        "SYS_5V_SENSE"
+      ],
+      "4": [
+        "IO4",
+        "PDM_CLK_SRC"
+      ],
+      "5": [
+        "IO5",
+        "PDM_RX"
+      ],
+      "12": [
+        "IO8",
+        "SENSOR_SDA"
+      ],
+      "17": [
+        "IO9",
+        "SENSOR_SCL"
+      ],
+      "18": [
+        "IO10",
+        "IMU_INT1"
+      ],
+      "19": [
+        "IO11",
+        "ENUM_DRV"
+      ],
+      "20": [
+        "IO12",
+        "EXT_EN"
+      ],
+      "21": [
+        "IO13",
+        "EXT_FAULT_N"
+      ],
+      "9": [
+        "IO16",
+        "RS485_DIR"
+      ],
+      "10": [
+        "IO17",
+        "U1TXD"
+      ],
+      "11": [
+        "IO18",
+        "U1RXD"
+      ],
+      "1": [
+        "GND",
+        "GND"
+      ],
+      "40": [
+        "GND",
+        "GND"
+      ],
+      "41": [
+        "EPAD",
+        "GND"
+      ],
+      "6": [
+        "IO6",
+        "NC"
+      ],
+      "8": [
+        "IO15",
+        "NC"
+      ],
+      "13": [
+        "IO19",
+        "MCU_DM"
+      ],
+      "14": [
+        "IO20",
+        "MCU_DP"
+      ],
+      "15": [
+        "IO3",
+        "NC"
+      ],
+      "22": [
+        "IO14",
+        "NC"
+      ],
+      "23": [
+        "IO21",
+        "NC"
+      ],
+      "24": [
+        "IO47",
+        "NC"
+      ],
+      "25": [
+        "IO48",
+        "NC"
+      ],
+      "28": [
+        "IO35",
+        "NC"
+      ],
+      "29": [
+        "IO36",
+        "NC"
+      ],
+      "30": [
+        "IO37",
+        "NC"
+      ],
+      "31": [
+        "IO38",
+        "NC"
+      ],
+      "32": [
+        "IO39",
+        "NC"
+      ],
+      "33": [
+        "IO40",
+        "NC"
+      ],
+      "34": [
+        "IO41",
+        "NC"
+      ],
+      "35": [
+        "IO42",
+        "NC"
+      ]
+    }
+  },
+  "C201": {
+    "sheet": "2",
+    "part": "CL31A106KOHNNNE",
+    "lcsc": "C1849",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C202": {
+    "sheet": "2",
+    "part": "CC0603KRX7R9BB104",
+    "lcsc": "C14663",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R201": {
+    "sheet": "2",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "MCU_EN"
+      ]
+    }
+  },
+  "C203": {
+    "sheet": "2",
+    "part": "CL10B105KA8NNNC",
+    "lcsc": "C29936",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "MCU_EN"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R202": {
+    "sheet": "2",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "BOOT"
+      ]
+    }
+  },
+  "R203": {
+    "sheet": "2",
+    "part": "",
+    "lcsc": "",
+    "fit": "DNP",
+    "pins": {
+      "1": [
+        "1",
+        "STRAP46"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R204": {
+    "sheet": "2",
+    "part": "",
+    "lcsc": "",
+    "fit": "DNP",
+    "pins": {
+      "1": [
+        "1",
+        "STRAP45"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R205": {
+    "sheet": "2",
+    "part": "RNCF0603DTC499R",
+    "lcsc": "C4193829",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "U0TXD"
+      ],
+      "2": [
+        "2",
+        "TX0_PAD"
+      ]
+    }
+  },
+  "J201": {
+    "sheet": "2",
+    "part": "",
+    "lcsc": "",
+    "fit": "DNP",
+    "pins": {
+      "1": [
+        "GND",
+        "GND"
+      ],
+      "2": [
+        "3V3 REF",
+        "3V3"
+      ],
+      "3": [
+        "TX0",
+        "TX0_PAD"
+      ],
+      "4": [
+        "RX0",
+        "U0RXD"
+      ],
+      "5": [
+        "BOOT",
+        "BOOT"
+      ],
+      "6": [
+        "EN",
+        "MCU_EN"
+      ]
+    }
+  },
+  "U51": {
+    "sheet": "3",
+    "part": "AHT20",
+    "lcsc": "C2757850",
+    "fit": "YES",
+    "pins": {
+      "2": [
+        "VDD",
+        "V_AHT"
+      ],
+      "5": [
+        "GND",
+        "GND"
+      ],
+      "1": [
+        "NC",
+        "NC"
+      ],
+      "3": [
+        "SCL",
+        "SENSOR_SCL"
+      ],
+      "4": [
+        "SDA",
+        "SENSOR_SDA"
+      ],
+      "6": [
+        "NC",
+        "NC"
+      ]
+    }
+  },
+  "R53": {
+    "sheet": "3",
+    "part": "0603WAF0000T5E",
+    "lcsc": "C21189",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "V_AHT"
+      ]
+    }
+  },
+  "C51": {
+    "sheet": "3",
+    "part": "CL21A106KAYNNNE",
+    "lcsc": "C15850",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "V_AHT"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R51": {
+    "sheet": "3",
+    "part": "0603WAF4701T5E",
+    "lcsc": "C23162",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "SENSOR_SDA"
+      ]
+    }
+  },
+  "TP51": {
+    "sheet": "3",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "SENSOR_SDA"
+      ]
+    }
+  },
+  "R52": {
+    "sheet": "3",
+    "part": "0603WAF4701T5E",
+    "lcsc": "C23162",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "SENSOR_SCL"
+      ]
+    }
+  },
+  "TP52": {
+    "sheet": "3",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "SENSOR_SCL"
+      ]
+    }
+  },
+  "U52": {
+    "sheet": "3",
+    "part": "VEML7700-TR",
+    "lcsc": "C504893",
+    "fit": "YES",
+    "pins": {
+      "2": [
+        "VDD",
+        "3V3"
+      ],
+      "3": [
+        "GND",
+        "GND"
+      ],
+      "1": [
+        "SCL",
+        "SENSOR_SCL"
+      ],
+      "4": [
+        "SDA",
+        "SENSOR_SDA"
+      ]
+    }
+  },
+  "C52": {
+    "sheet": "3",
+    "part": "CC0603KRX7R9BB104",
+    "lcsc": "C14663",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "U53": {
+    "sheet": "3",
+    "part": "LSM6DS3TR-C",
+    "lcsc": "C967633",
+    "fit": "YES",
+    "pins": {
+      "5": [
+        "VDDIO",
+        "3V3"
+      ],
+      "8": [
+        "VDD",
+        "3V3"
+      ],
+      "12": [
+        "CS",
+        "3V3"
+      ],
+      "1": [
+        "SA0",
+        "GND"
+      ],
+      "2": [
+        "SDx",
+        "GND"
+      ],
+      "3": [
+        "SCx",
+        "GND"
+      ],
+      "6": [
+        "GND",
+        "GND"
+      ],
+      "7": [
+        "GND",
+        "GND"
+      ],
+      "13": [
+        "SCL",
+        "SENSOR_SCL"
+      ],
+      "14": [
+        "SDA",
+        "SENSOR_SDA"
+      ],
+      "4": [
+        "INT1",
+        "IMU_INT1"
+      ],
+      "9": [
+        "INT2",
+        "NC"
+      ],
+      "10": [
+        "NC",
+        "NC"
+      ],
+      "11": [
+        "NC",
+        "NC"
+      ]
+    }
+  },
+  "C53": {
+    "sheet": "3",
+    "part": "CC0603KRX7R9BB104",
+    "lcsc": "C14663",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C54": {
+    "sheet": "3",
+    "part": "CC0603KRX7R9BB104",
+    "lcsc": "C14663",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "MIC61": {
+    "sheet": "3",
+    "part": "MSM261DDB020",
+    "lcsc": "C27636198",
+    "fit": "YES",
+    "pins": {
+      "5": [
+        "VDD",
+        "V_MIC"
+      ],
+      "2": [
+        "L/R",
+        "MIC_LR"
+      ],
+      "3": [
+        "GND",
+        "GND"
+      ],
+      "4": [
+        "CLK",
+        "MIC_CLK"
+      ],
+      "1": [
+        "DATA",
+        "MIC_DATA"
+      ]
+    }
+  },
+  "TP61": {
+    "sheet": "3",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "MIC_CLK"
+      ]
+    }
+  },
+  "R63": {
+    "sheet": "3",
+    "part": "0603WAF220JT5E",
+    "lcsc": "C23345",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "MIC_CLK"
+      ],
+      "2": [
+        "2",
+        "PDM_CLK_SRC"
+      ]
+    }
+  },
+  "TP62": {
+    "sheet": "3",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "MIC_DATA"
+      ]
+    }
+  },
+  "R64": {
+    "sheet": "3",
+    "part": "0603WAF220JT5E",
+    "lcsc": "C23345",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "MIC_DATA"
+      ],
+      "2": [
+        "2",
+        "PDM_RX"
+      ]
+    }
+  },
+  "R61": {
+    "sheet": "3",
+    "part": "0603WAF1000T5E",
+    "lcsc": "C22775",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "V_MIC"
+      ]
+    }
+  },
+  "C61": {
+    "sheet": "3",
+    "part": "CC0603KRX7R9BB104",
+    "lcsc": "C14663",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "V_MIC"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "D61": {
+    "sheet": "3",
+    "part": "",
+    "lcsc": "",
+    "fit": "DNP",
+    "pins": {
+      "1": [
+        "1",
+        "V_MIC"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R62": {
+    "sheet": "3",
+    "part": "0603WAF0000T5E",
+    "lcsc": "C21189",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "MIC_LR"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "U701": {
+    "sheet": "4",
+    "part": "THVD1410DR",
+    "lcsc": "C2671345",
+    "fit": "YES",
+    "pins": {
+      "4": [
+        "D",
+        "RS_D"
+      ],
+      "1": [
+        "R",
+        "RS_R"
+      ],
+      "2": [
+        "RE_N",
+        "RS485_DIR"
+      ],
+      "3": [
+        "DE",
+        "RS485_DIR"
+      ],
+      "6": [
+        "A",
+        "RS485_A"
+      ],
+      "7": [
+        "B",
+        "RS485_B"
+      ],
+      "8": [
+        "VCC",
+        "3V3"
+      ],
+      "5": [
+        "GND",
+        "GND"
+      ]
+    }
+  },
+  "R702": {
+    "sheet": "4",
+    "part": "0603WAF330JT5E",
+    "lcsc": "C23140",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "U1TXD"
+      ],
+      "2": [
+        "2",
+        "RS_D"
+      ]
+    }
+  },
+  "R704": {
+    "sheet": "4",
+    "part": "0603WAF330JT5E",
+    "lcsc": "C23140",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "U1RXD"
+      ],
+      "2": [
+        "2",
+        "RS_R"
+      ]
+    }
+  },
+  "R706": {
+    "sheet": "4",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "RS485_DIR"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R703": {
+    "sheet": "4",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "RS_D"
+      ]
+    }
+  },
+  "R705": {
+    "sheet": "4",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "U1RXD"
+      ]
+    }
+  },
+  "C701": {
+    "sheet": "4",
+    "part": "CC0603KRX7R9BB104",
+    "lcsc": "C14663",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C702": {
+    "sheet": "4",
+    "part": "CL10B105KA8NNNC",
+    "lcsc": "C29936",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R701": {
+    "sheet": "4",
+    "part": "CR1206AFX-1200ELF",
+    "lcsc": "C19947079",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "RS485_A"
+      ],
+      "2": [
+        "2",
+        "TERM"
+      ]
+    }
+  },
+  "SJ701": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "1",
+        "TERM"
+      ],
+      "2": [
+        "2",
+        "RS485_B"
+      ]
+    }
+  },
+  "D701": {
+    "sheet": "4",
+    "part": "SM712-02HTG",
+    "lcsc": "C172881",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "IO1",
+        "RS485_A"
+      ],
+      "2": [
+        "IO2",
+        "RS485_B"
+      ],
+      "3": [
+        "GND",
+        "GND"
+      ]
+    }
+  },
+  "R707": {
+    "sheet": "4",
+    "part": "0603WAF1001T5E",
+    "lcsc": "C21190",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "ENUM_DRV"
+      ],
+      "2": [
+        "2",
+        "ENUM_OUT"
+      ]
+    }
+  },
+  "R708": {
+    "sheet": "4",
+    "part": "0603WAF4702T5E",
+    "lcsc": "C25819",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "ENUM_OUT"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "D702": {
+    "sheet": "4",
+    "part": "TPD1E10B06DPYR",
+    "lcsc": "C48260",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "ENUM_OUT"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "WA1": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "EXT_5V"
+      ]
+    }
+  },
+  "WA2": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "GND"
+      ]
+    }
+  },
+  "WA3": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "RS485_A"
+      ]
+    }
+  },
+  "WA4": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "RS485_B"
+      ]
+    }
+  },
+  "WA5": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "ENUM_OUT"
+      ]
+    }
+  },
+  "U801": {
+    "sheet": "4",
+    "part": "TPS2553DBVR-1",
+    "lcsc": "C111738",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "IN",
+        "EXT_IN"
+      ],
+      "3": [
+        "EN",
+        "EXT_EN"
+      ],
+      "2": [
+        "GND",
+        "GND"
+      ],
+      "6": [
+        "OUT",
+        "EXT_5V"
+      ],
+      "4": [
+        "FAULT_N",
+        "EXT_FAULT_N"
+      ],
+      "5": [
+        "ILIM",
+        "ILIM"
+      ]
+    }
+  },
+  "SJ302": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "1",
+        "SYS_5V"
+      ],
+      "2": [
+        "2",
+        "EXT_IN"
+      ]
+    }
+  },
+  "C801": {
+    "sheet": "4",
+    "part": "CC0603KRX7R9BB104",
+    "lcsc": "C14663",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "EXT_IN"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "C802": {
+    "sheet": "4",
+    "part": "CL10B105KA8NNNC",
+    "lcsc": "C29936",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "EXT_IN"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R802": {
+    "sheet": "4",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "EXT_EN"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R801": {
+    "sheet": "4",
+    "part": "SCR0603F23K7",
+    "lcsc": "C5140200",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "ILIM"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "TP801": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "EXT_5V"
+      ]
+    }
+  },
+  "C803": {
+    "sheet": "4",
+    "part": "CL21A106KAYNNNE",
+    "lcsc": "C15850",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "EXT_5V"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R804": {
+    "sheet": "4",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "EXT_5V"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "D801": {
+    "sheet": "4",
+    "part": "TPD1E10B06DPYR",
+    "lcsc": "C48260",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "EXT_5V"
+      ],
+      "2": [
+        "2",
+        "GND"
+      ]
+    }
+  },
+  "R803": {
+    "sheet": "4",
+    "part": "0603WAF1002T5E",
+    "lcsc": "C25804",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "3V3"
+      ],
+      "2": [
+        "2",
+        "EXT_FAULT_N"
+      ]
+    }
+  },
+  "TP802": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "EXT_EN"
+      ]
+    }
+  },
+  "TP803": {
+    "sheet": "4",
+    "part": "",
+    "lcsc": "",
+    "fit": "PCB",
+    "pins": {
+      "1": [
+        "PAD",
+        "EXT_FAULT_N"
+      ]
+    }
+  },
+  "D304": {
+    "sheet": "5",
+    "part": "USBLC6-2SC6",
+    "lcsc": "C7519",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "I/O1",
+        "USB_DP"
+      ],
+      "2": [
+        "GND",
+        "GND"
+      ],
+      "3": [
+        "I/O2",
+        "USB_DM"
+      ],
+      "6": [
+        "I/O1",
+        "USB_DP"
+      ],
+      "5": [
+        "VBUS",
+        "SYS_5V"
+      ],
+      "4": [
+        "I/O2",
+        "USB_DM"
+      ]
+    }
+  },
+  "R317": {
+    "sheet": "5",
+    "part": "0603WAF330JT5E",
+    "lcsc": "C23140",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "USB_DP"
+      ],
+      "2": [
+        "2",
+        "MCU_DP"
+      ]
+    }
+  },
+  "R318": {
+    "sheet": "5",
+    "part": "0603WAF330JT5E",
+    "lcsc": "C23140",
+    "fit": "YES",
+    "pins": {
+      "1": [
+        "1",
+        "USB_DM"
+      ],
+      "2": [
+        "2",
+        "MCU_DM"
+      ]
+    }
+  }
+}

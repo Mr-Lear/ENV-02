@@ -1,0 +1,19 @@
+{
+  "revision": "A07 R1",
+  "status": "engineering review only",
+  "components": 32,
+  "fit_per_board": 31,
+  "lines": 16,
+  "logic_pins": 121,
+  "physical_pads": 133,
+  "vias": 54,
+  "tracks": 195,
+  "schematic_pcb": "match",
+  "pcb_cpl": "match",
+  "lib_pin_vs_pad": "match",
+  "eda_drc": "pending",
+  "jlc_dfm": "pending",
+  "coupon": "unconfirmed",
+  "price": "not quoted",
+  "hardware": "untested"
+}

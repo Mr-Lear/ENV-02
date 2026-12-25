@@ -1,0 +1,163 @@
+{
+  "name": "ENV02-CORE-A05",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-25 11:25:09",
+  "updated_at": "2026-12-25 11:25:09",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "ENV-02 主板 / 四层 1.6 mm / J201 2.54 mm",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "e17155f75305c487",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "bf4357de14e5df04": {
+        "uuid": "bf4357de14e5df04",
+        "title": "Board1",
+        "zIndex": 1
+      },
+      "855da42bdbac2e82": {
+        "uuid": "855da42bdbac2e82",
+        "title": "Board2",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "25c3b7417eb94663": {
+        "uuid": "25c3b7417eb94663",
+        "name": "Schematic1",
+        "board": "bf4357de14e5df04",
+        "source": "",
+        "version": "1798169112573",
+        "updateTime": 1798169112573
+      },
+      "ca225c00365b8194": {
+        "uuid": "ca225c00365b8194",
+        "name": "Schematic2",
+        "board": "855da42bdbac2e82",
+        "source": "",
+        "version": "1798171553343",
+        "updateTime": 1798171553343
+      }
+    },
+    "sheets": {
+      "7790f206d59aaffe": {
+        "uuid": "7790f206d59aaffe",
+        "title": "P1",
+        "schematic_uuid": "25c3b7417eb94663",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798169112573",
+        "updateTime": 1798169112573
+      },
+      "547c2b3b95aab316": {
+        "uuid": "547c2b3b95aab316",
+        "title": "P1",
+        "schematic_uuid": "ca225c00365b8194",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798171550200",
+        "updateTime": 1798171550200
+      },
+      "a8200a708eda20ad": {
+        "uuid": "a8200a708eda20ad",
+        "title": "P2",
+        "schematic_uuid": "ca225c00365b8194",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798171551894",
+        "updateTime": 1798171551894
+      },
+      "294daa5dcfd74819": {
+        "uuid": "294daa5dcfd74819",
+        "title": "P3",
+        "schematic_uuid": "ca225c00365b8194",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798171553343",
+        "updateTime": 1798171553343
+      },
+      "9442a50ae641c22c": {
+        "uuid": "9442a50ae641c22c",
+        "title": "P4",
+        "schematic_uuid": "ca225c00365b8194",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798169764298",
+        "updateTime": 1798169764298
+      },
+      "7eb27ee33f67befa": {
+        "uuid": "7eb27ee33f67befa",
+        "title": "P5",
+        "schematic_uuid": "ca225c00365b8194",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798169765451",
+        "updateTime": 1798169765451
+      }
+    },
+    "pcbs": {
+      "64d523ac249e8b0c": {
+        "uuid": "64d523ac249e8b0c",
+        "title": "PCB1",
+        "board": "bf4357de14e5df04",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798169111582",
+        "updateTime": 1798169111582
+      },
+      "103bf01554671762": {
+        "uuid": "103bf01554671762",
+        "title": "PCB2",
+        "board": "855da42bdbac2e82",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798172649514",
+        "updateTime": 1798172649514
+      }
+    },
+    "panels": {
+      "e61fad520cb2ed7e": {
+        "uuid": "e61fad520cb2ed7e",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "e17155f75305c487",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

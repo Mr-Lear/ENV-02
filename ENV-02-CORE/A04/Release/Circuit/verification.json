@@ -1,0 +1,19 @@
+{
+  "revision": "A0.4",
+  "tests": [
+    "KiCad PASS  87 populated BOM references / 312 pins / 359 segments / 24 NC / 56 nets",
+    "EasyEDA Std PASS  87 populated BOM references / 312 pins / 359 segments / 24 NC / 56 nets",
+    "Pin assignment and harness order PASS. Not a substitute for native ERC or bench validation.",
+    "PCB-A PASS  82 SMT positions / 43 distinct order codes. PCB-B: 5 hand-fitted pins."
+  ],
+  "remap": {
+    "TP210": "J201.1",
+    "TP209": "J201.2",
+    "TP205": "J201.3",
+    "TP206": "J201.4",
+    "TP207": "J201.5",
+    "TP208": "J201.6"
+  },
+  "other_assignments_unchanged": 306,
+  "scope": "Logical connectivity, not physical verification."
+}

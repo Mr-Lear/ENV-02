@@ -1,0 +1,2332 @@
+{
+ "WIFIM-SMD_ESP32-S3-WROOM-1-N8": [
+  {
+   "centerX": -350.385,
+   "centerY": 352.545,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": 302.545,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": 252.545,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": 202.545,
+   "num": "4",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": 152.545,
+   "num": "5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": 102.545,
+   "num": "6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": 52.545,
+   "num": "7",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": 2.545,
+   "num": "8",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": -47.455,
+   "num": "9",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": -97.455,
+   "num": "10",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": -147.455,
+   "num": "11",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": -197.455,
+   "num": "12",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": -247.455,
+   "num": "13",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -350.385,
+   "centerY": -297.455,
+   "num": "14",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -274.995,
+   "centerY": -352.545,
+   "num": "15",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -224.995,
+   "centerY": -352.545,
+   "num": "16",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -174.995,
+   "centerY": -352.545,
+   "num": "17",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -124.995,
+   "centerY": -352.545,
+   "num": "18",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -74.995,
+   "centerY": -352.545,
+   "num": "19",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -24.995,
+   "centerY": -352.545,
+   "num": "20",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 25.005,
+   "centerY": -352.545,
+   "num": "21",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 75.005,
+   "centerY": -352.545,
+   "num": "22",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 125.005,
+   "centerY": -352.545,
+   "num": "23",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 175.005,
+   "centerY": -352.545,
+   "num": "24",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 225.005,
+   "centerY": -352.545,
+   "num": "25",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 275.005,
+   "centerY": -352.545,
+   "num": "26",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 59.055,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": -297.455,
+   "num": "27",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": -247.455,
+   "num": "28",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": -197.455,
+   "num": "29",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": -147.455,
+   "num": "30",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": -97.455,
+   "num": "31",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": -47.455,
+   "num": "32",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 2.545,
+   "num": "33",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 52.545,
+   "num": "34",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 102.545,
+   "num": "35",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 152.545,
+   "num": "36",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 202.545,
+   "num": "37",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 252.545,
+   "num": "38",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 302.545,
+   "num": "39",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 350.385,
+   "centerY": 352.545,
+   "num": "40",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 59.055,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -59.035,
+   "centerY": 48.625,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -114.155,
+   "centerY": 48.625,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -3.915,
+   "centerY": 48.625,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -3.915,
+   "centerY": 103.745,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -59.035,
+   "centerY": 103.745,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -114.155,
+   "centerY": 103.745,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -114.155,
+   "centerY": -6.495,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -59.035,
+   "centerY": -6.495,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  },
+  {
+   "centerX": -3.915,
+   "centerY": -6.495,
+   "num": "41",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 35.433,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 90
+  }
+ ],
+ "USB-C_SMD-TYPE-C-31-M-12_1": [
+  {
+   "centerX": -68.9,
+   "centerY": 97.405,
+   "num": "B8",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -49.21,
+   "centerY": 97.405,
+   "num": "A5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -29.53,
+   "centerY": 97.405,
+   "num": "B7",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -9.84,
+   "centerY": 97.405,
+   "num": "A6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 9.84,
+   "centerY": 97.405,
+   "num": "A7",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 29.53,
+   "centerY": 97.405,
+   "num": "B6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 49.2,
+   "centerY": 97.405,
+   "num": "A8",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 68.9,
+   "centerY": 97.405,
+   "num": "B5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 51.181,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -125.98,
+   "centerY": 97.405,
+   "num": "A1B12",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     -114.172,
+     71.817,
+     "L",
+     -114.172,
+     122.999,
+     -125.983,
+     122.999,
+     -125.983,
+     122.993,
+     -137.793,
+     122.993,
+     -137.793,
+     71.811,
+     -125.982,
+     71.811,
+     -125.982,
+     71.817,
+     -114.172,
+     71.817
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 125.99,
+   "centerY": 97.405,
+   "num": "B1A12",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     114.173,
+     122.999,
+     "L",
+     114.173,
+     71.819,
+     125.984,
+     71.819,
+     125.985,
+     71.819,
+     137.796,
+     71.819,
+     137.796,
+     122.999,
+     125.985,
+     122.999,
+     125.984,
+     122.999,
+     114.173,
+     122.999
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 94.5,
+   "centerY": 97.405,
+   "num": "B4A9",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     106.306,
+     71.819,
+     "L",
+     106.306,
+     122.999,
+     94.495,
+     122.999,
+     94.494,
+     122.999,
+     82.683,
+     122.999,
+     82.683,
+     71.819,
+     94.494,
+     71.819,
+     94.495,
+     71.819,
+     106.306,
+     71.819
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -94.49,
+   "centerY": 97.405,
+   "num": "A4B9",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     -82.676,
+     71.813,
+     "L",
+     -82.676,
+     122.993,
+     -94.488,
+     122.993,
+     -94.488,
+     122.992,
+     -106.297,
+     122.992,
+     -106.297,
+     71.812,
+     -94.485,
+     71.812,
+     -94.485,
+     71.813,
+     -82.676,
+     71.813
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 170.28,
+   "centerY": -97.405,
+   "num": "2",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 47.244,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 170.28,
+   "centerY": 67.155,
+   "num": "1",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 47.244,
+    "height": 78.74
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -170.28,
+   "centerY": 67.155,
+   "num": "4",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 47.244,
+    "height": 78.74
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -170.28,
+   "centerY": -97.405,
+   "num": "3",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 47.244,
+    "height": 70.866
+   },
+   "padAngle": 0
+  }
+ ],
+ "SMA_L4.3-W2.6-LS5.2-RD": [
+  {
+   "centerX": 86.61,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 78.74,
+    "height": 78.74,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": -86.61,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 78.74,
+    "height": 78.74,
+    "radius": 0
+   },
+   "padAngle": 180
+  }
+ ],
+ "VQFN-10_L2.0-W2.0-P0.45-TL": [
+  {
+   "centerX": -36.02,
+   "centerY": 35.43,
+   "num": "1",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     -34.057,
+     47.244,
+     "L",
+     -34.057,
+     35.433,
+     -47.835,
+     35.433,
+     -47.835,
+     23.622,
+     -34.057,
+     23.622,
+     -24.215,
+     23.622,
+     -24.213,
+     23.622,
+     -24.213,
+     35.433,
+     -24.215,
+     35.433,
+     -24.215,
+     47.244,
+     -34.057,
+     47.244
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -35.64,
+   "centerY": -35.43,
+   "num": "4",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     -33.676,
+     -47.244,
+     "L",
+     -33.676,
+     -35.432,
+     -47.454,
+     -35.432,
+     -47.454,
+     -23.622,
+     -33.676,
+     -23.622,
+     -23.834,
+     -23.622,
+     -23.832,
+     -23.622,
+     -23.832,
+     -35.432,
+     -23.834,
+     -35.432,
+     -23.834,
+     -47.244,
+     -33.676,
+     -47.244
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 36.02,
+   "centerY": -35.43,
+   "num": "7",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     34.056,
+     -47.243,
+     "L",
+     34.056,
+     -35.432,
+     47.834,
+     -35.432,
+     47.834,
+     -23.621,
+     34.056,
+     -23.621,
+     24.214,
+     -23.621,
+     24.212,
+     -23.621,
+     24.212,
+     -35.432,
+     24.214,
+     -35.432,
+     24.214,
+     -47.243,
+     34.056,
+     -47.243
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 36.02,
+   "centerY": 35.43,
+   "num": "10",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     34.056,
+     47.244,
+     "L",
+     34.056,
+     35.433,
+     47.834,
+     35.433,
+     47.834,
+     23.622,
+     34.056,
+     23.622,
+     24.214,
+     23.622,
+     24.212,
+     23.622,
+     24.212,
+     35.433,
+     24.214,
+     35.433,
+     24.214,
+     47.244,
+     34.056,
+     47.244
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -9.25,
+   "centerY": 0,
+   "num": "5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 94.488,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 10.43,
+   "centerY": 0,
+   "num": "6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.811,
+    "height": 94.488,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -35.63,
+   "centerY": 8.86,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 9.843,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 270
+  },
+  {
+   "centerX": -35.64,
+   "centerY": -8.86,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 9.843,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 270
+  },
+  {
+   "centerX": 35.63,
+   "centerY": 8.86,
+   "num": "9",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 9.843,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 270
+  },
+  {
+   "centerX": 35.63,
+   "centerY": -8.86,
+   "num": "8",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 9.843,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 270
+  }
+ ],
+ "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR": [
+  {
+   "centerX": 47.245,
+   "centerY": -37.4,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 20.945,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 47.245,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 20.945,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 47.245,
+   "centerY": 37.4,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 20.945,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -47.245,
+   "centerY": 37.4,
+   "num": "4",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 20.945,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -47.245,
+   "centerY": 0,
+   "num": "5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 20.945,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -47.245,
+   "centerY": -37.4,
+   "num": "6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 20.945,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "IND-SMD_L7.0-W6.6": [
+  {
+   "centerX": -118.106,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 94.488,
+    "height": 125.984,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 118.114,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 94.488,
+    "height": 125.984,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "SENSOR-SMD_L3.0-W3.0-P1.00-BR": [
+  {
+   "centerX": 39.369,
+   "centerY": -39.369,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 19.685,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": 39.369,
+   "centerY": 0.001,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 19.685,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": 39.369,
+   "centerY": 39.371,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 19.685,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": -39.371,
+   "centerY": 39.371,
+   "num": "4",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 19.685,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": -39.371,
+   "centerY": 0.001,
+   "num": "5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 19.685,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": -39.371,
+   "centerY": -39.369,
+   "num": "6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 19.685,
+    "radius": 0
+   },
+   "padAngle": 180
+  }
+ ],
+ "LED-SMD_4P-L6.8-W2.4_VEML7700-TR": [
+  {
+   "centerX": 75,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 70.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 25,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 70.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -25,
+   "centerY": 0,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 70.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -75,
+   "centerY": 0,
+   "num": "4",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 70.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "LGA-14_L3.0-W2.5-P0.50-TL": [
+  {
+   "centerX": -49.685,
+   "centerY": 29.53,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -49.685,
+   "centerY": 9.84,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -49.685,
+   "centerY": -9.84,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -49.685,
+   "centerY": -29.53,
+   "num": "4",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -19.685,
+   "centerY": -39.86,
+   "num": "5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.024,
+    "height": 26.575,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -0.005,
+   "centerY": -39.86,
+   "num": "6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.024,
+    "height": 26.575,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 19.685,
+   "centerY": -39.86,
+   "num": "7",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.024,
+    "height": 26.575,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 49.685,
+   "centerY": -29.53,
+   "num": "8",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 49.685,
+   "centerY": -9.84,
+   "num": "9",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 49.685,
+   "centerY": 9.84,
+   "num": "10",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 49.685,
+   "centerY": 29.53,
+   "num": "11",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 26.575,
+    "height": 11.024,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 19.685,
+   "centerY": 39.86,
+   "num": "12",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.024,
+    "height": 26.575,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -0.005,
+   "centerY": 39.86,
+   "num": "13",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.024,
+    "height": 26.575,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -19.685,
+   "centerY": 39.86,
+   "num": "14",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 11.024,
+    "height": 26.575,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "MIC-SMD_5P_L3.5-W2.7-P0.82_SPH0641LU4H-1": [
+  {
+   "centerX": 32.99,
+   "centerY": 49.59,
+   "num": "5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 28.74,
+    "height": 20.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 32.99,
+   "centerY": 17.23,
+   "num": "4",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 28.74,
+    "height": 20.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -32.99,
+   "centerY": 17.23,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 28.74,
+    "height": 20.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -32.99,
+   "centerY": 49.59,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 28.74,
+    "height": 20.866,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 18.06,
+   "centerY": -14.91,
+   "num": "3",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     31.76,
+     -28.09,
+     "L",
+     31.76,
+     -28.084,
+     31.52,
+     -26.49,
+     31.2,
+     -24.91,
+     30.801,
+     -23.347,
+     30.324,
+     -21.808,
+     29.77,
+     -20.294,
+     29.14,
+     -18.809,
+     28.436,
+     -17.359,
+     27.66,
+     -15.946,
+     26.814,
+     -14.573,
+     25.9,
+     -13.245,
+     24.92,
+     -11.965,
+     23.877,
+     -10.736,
+     22.773,
+     -9.561,
+     21.611,
+     -8.443,
+     20.395,
+     -7.385,
+     19.127,
+     -6.39,
+     17.81,
+     -5.46,
+     16.448,
+     -4.597,
+     15.044,
+     -3.804,
+     13.602,
+     -3.083,
+     12.126,
+     -2.435,
+     10.619,
+     -1.863,
+     9.085,
+     -1.367,
+     7.527,
+     -0.949,
+     5.951,
+     -0.61,
+     4.36,
+     -0.351,
+     4.36,
+     -12.233,
+     4.431,
+     -12.478,
+     4.37,
+     -12.726,
+     5.651,
+     -13.082,
+     6.906,
+     -13.522,
+     8.129,
+     -14.043,
+     9.315,
+     -14.644,
+     10.459,
+     -15.322,
+     11.556,
+     -16.073,
+     12.601,
+     -16.895,
+     13.589,
+     -17.784,
+     14.517,
+     -18.736,
+     15.38,
+     -19.748,
+     16.175,
+     -20.814,
+     16.898,
+     -21.93,
+     17.545,
+     -23.091,
+     18.115,
+     -24.292,
+     18.604,
+     -25.528,
+     19.011,
+     -26.794,
+     19.334,
+     -28.084,
+     31.76,
+     -28.09
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 17.84,
+   "centerY": -49.59,
+   "num": "3",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     3.969,
+     -63.82,
+     "L",
+     3.975,
+     -63.82,
+     5.569,
+     -63.58,
+     7.149,
+     -63.26,
+     8.712,
+     -62.861,
+     10.251,
+     -62.384,
+     11.765,
+     -61.83,
+     13.25,
+     -61.2,
+     14.7,
+     -60.496,
+     16.113,
+     -59.72,
+     17.486,
+     -58.874,
+     18.814,
+     -57.96,
+     20.094,
+     -56.98,
+     21.323,
+     -55.937,
+     22.498,
+     -54.833,
+     23.616,
+     -53.671,
+     24.674,
+     -52.455,
+     25.669,
+     -51.187,
+     26.599,
+     -49.87,
+     27.462,
+     -48.508,
+     28.255,
+     -47.104,
+     28.976,
+     -45.662,
+     29.624,
+     -44.186,
+     30.196,
+     -42.679,
+     30.692,
+     -41.145,
+     31.11,
+     -39.587,
+     31.449,
+     -38.011,
+     31.708,
+     -36.42,
+     19.826,
+     -36.42,
+     19.581,
+     -36.491,
+     19.333,
+     -36.43,
+     18.977,
+     -37.711,
+     18.537,
+     -38.966,
+     18.016,
+     -40.189,
+     17.415,
+     -41.375,
+     16.737,
+     -42.519,
+     15.986,
+     -43.616,
+     15.164,
+     -44.661,
+     14.275,
+     -45.649,
+     13.323,
+     -46.577,
+     12.311,
+     -47.44,
+     11.245,
+     -48.235,
+     10.129,
+     -48.958,
+     8.968,
+     -49.605,
+     7.767,
+     -50.175,
+     6.531,
+     -50.664,
+     5.265,
+     -51.071,
+     3.975,
+     -51.394,
+     3.969,
+     -63.82
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -18.06,
+   "centerY": -49.21,
+   "num": "3",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     -31.76,
+     -36.029,
+     "L",
+     -31.76,
+     -36.033,
+     -31.52,
+     -37.627,
+     -31.2,
+     -39.208,
+     -30.802,
+     -40.77,
+     -30.324,
+     -42.31,
+     -29.77,
+     -43.824,
+     -29.14,
+     -45.308,
+     -28.437,
+     -46.758,
+     -27.661,
+     -48.172,
+     -26.815,
+     -49.544,
+     -25.9,
+     -50.872,
+     -24.92,
+     -52.152,
+     -23.877,
+     -53.381,
+     -22.773,
+     -54.557,
+     -21.612,
+     -55.675,
+     -20.395,
+     -56.733,
+     -19.127,
+     -57.728,
+     -17.81,
+     -58.658,
+     -16.448,
+     -59.521,
+     -15.044,
+     -60.314,
+     -13.602,
+     -61.035,
+     -12.126,
+     -61.683,
+     -10.619,
+     -62.255,
+     -9.085,
+     -62.751,
+     -7.528,
+     -63.169,
+     -5.951,
+     -63.508,
+     -4.36,
+     -63.767,
+     -4.36,
+     -51.885,
+     -4.431,
+     -51.639,
+     -4.37,
+     -51.391,
+     -5.651,
+     -51.035,
+     -6.906,
+     -50.595,
+     -8.129,
+     -50.074,
+     -9.315,
+     -49.473,
+     -10.459,
+     -48.795,
+     -11.556,
+     -48.044,
+     -12.601,
+     -47.222,
+     -13.589,
+     -46.333,
+     -14.517,
+     -45.381,
+     -15.38,
+     -44.369,
+     -16.175,
+     -43.303,
+     -16.898,
+     -42.187,
+     -17.545,
+     -41.026,
+     -18.115,
+     -39.825,
+     -18.604,
+     -38.589,
+     -19.011,
+     -37.323,
+     -19.334,
+     -36.033,
+     -31.76,
+     -36.029
+    ]
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -17.84,
+   "centerY": -14.53,
+   "num": "3",
+   "defaultPad": {
+    "padType": "POLYGON",
+    "path": [
+     -3.97,
+     -0.3,
+     "L",
+     -3.976,
+     -0.3,
+     -5.571,
+     -0.54,
+     -7.151,
+     -0.86,
+     -8.713,
+     -1.259,
+     -10.253,
+     -1.736,
+     -11.767,
+     -2.29,
+     -13.251,
+     -2.92,
+     -14.701,
+     -3.624,
+     -16.114,
+     -4.4,
+     -17.487,
+     -5.246,
+     -18.815,
+     -6.16,
+     -20.095,
+     -7.14,
+     -21.324,
+     -8.183,
+     -22.499,
+     -9.287,
+     -23.617,
+     -10.449,
+     -24.675,
+     -11.665,
+     -25.67,
+     -12.933,
+     -26.601,
+     -14.25,
+     -27.463,
+     -15.612,
+     -28.256,
+     -17.016,
+     -28.977,
+     -18.458,
+     -29.625,
+     -19.934,
+     -30.197,
+     -21.441,
+     -30.693,
+     -22.975,
+     -31.111,
+     -24.533,
+     -31.45,
+     -26.109,
+     -31.709,
+     -27.7,
+     -19.827,
+     -27.7,
+     -19.582,
+     -27.629,
+     -19.334,
+     -27.69,
+     -18.978,
+     -26.409,
+     -18.538,
+     -25.154,
+     -18.017,
+     -23.931,
+     -17.416,
+     -22.745,
+     -16.739,
+     -21.601,
+     -15.987,
+     -20.504,
+     -15.165,
+     -19.459,
+     -14.276,
+     -18.471,
+     -13.324,
+     -17.543,
+     -12.312,
+     -16.68,
+     -11.246,
+     -15.885,
+     -10.13,
+     -15.163,
+     -8.969,
+     -14.515,
+     -7.768,
+     -13.945,
+     -6.532,
+     -13.456,
+     -5.266,
+     -13.049,
+     -3.976,
+     -12.726,
+     -3.97,
+     -0.3
+    ]
+   },
+   "padAngle": 0
+  }
+ ],
+ "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL": [
+  {
+   "centerX": 75,
+   "centerY": 102.36,
+   "num": "5",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 25,
+   "centerY": 102.36,
+   "num": "6",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -25,
+   "centerY": 102.36,
+   "num": "7",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -75,
+   "centerY": 102.36,
+   "num": "8",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 75,
+   "centerY": -102.36,
+   "num": "4",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 25,
+   "centerY": -102.36,
+   "num": "3",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -25,
+   "centerY": -102.36,
+   "num": "2",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -75,
+   "centerY": -102.36,
+   "num": "1",
+   "defaultPad": {
+    "padType": "OVAL",
+    "width": 23.15,
+    "height": 70.866
+   },
+   "padAngle": 0
+  }
+ ],
+ "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR": [
+  {
+   "centerX": 45.275,
+   "centerY": 37.4,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 39.37,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": -45.275,
+   "centerY": 0,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 39.37,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 180
+  },
+  {
+   "centerX": 45.275,
+   "centerY": -37.4,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 39.37,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 180
+  }
+ ],
+ "X1SON-2_L1.0-W0.6-P0.65-BI-1": [
+  {
+   "centerX": -19.687,
+   "centerY": -0.003,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 23.622,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 19.683,
+   "centerY": -0.003,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 23.622,
+    "height": 23.622,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL": [
+  {
+   "centerX": -37.4,
+   "centerY": -45.24,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 20.945,
+    "height": 42.205,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 0,
+   "centerY": -45.24,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 20.945,
+    "height": 42.205,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 37.4,
+   "centerY": -45.24,
+   "num": "3",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 20.945,
+    "height": 42.205,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 37.4,
+   "centerY": 45.24,
+   "num": "4",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 20.945,
+    "height": 42.205,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": 0,
+   "centerY": 45.24,
+   "num": "5",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 20.945,
+    "height": 42.205,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -37.4,
+   "centerY": 45.24,
+   "num": "6",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 20.945,
+    "height": 42.205,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "R0603": [
+  {
+   "centerX": 29.66,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.751,
+    "height": 34.016,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -29.66,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.751,
+    "height": 34.016,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "C1206": [
+  {
+   "centerX": 62.7,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 58.465,
+    "height": 68.031,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -62.7,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 58.465,
+    "height": 68.031,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "C0603": [
+  {
+   "centerX": 27.56,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -27.56,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 31.496,
+    "height": 35.433,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "C0805": [
+  {
+   "centerX": 39.37,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 55.512,
+    "height": 53.15,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -39.37,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 55.512,
+    "height": 53.15,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ],
+ "R1206": [
+  {
+   "centerX": 58.22,
+   "centerY": 0,
+   "num": "2",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 47.54,
+    "height": 66.969,
+    "radius": 0
+   },
+   "padAngle": 0
+  },
+  {
+   "centerX": -58.22,
+   "centerY": 0,
+   "num": "1",
+   "defaultPad": {
+    "padType": "RECT",
+    "width": 47.54,
+    "height": 66.969,
+    "radius": 0
+   },
+   "padAngle": 0
+  }
+ ]
+}
