@@ -1,6 +1,6 @@
 from audit import *
 from shapely import Polygon
-d=Path('../Release/PCB-A')
+d=Path('../../archive/ENV-02-CORE/Release-legacy/PCB-A')
 z=zipfile.ZipFile(d/'CORE-A03-Gerber.zip')
 t=z.read('NPTH.drl').decode().replace('\r','')
 xy=lambda t:[(float(x)-50,float(y)-50)for x,y in re.findall(r'X([\d.]+)Y([\d.]+)',t)]
@@ -16,4 +16,3 @@ do('A_outline_geometry',actual.is_valid and actual.hausdorff_distance(outline)<.
 q={r[0]:[float(r[1].replace('mm',''))-50,float(r[2].replace('mm',''))-50,float(r[4])]for r in list(csv.reader((d/'PCB-A-CPL.csv').open(encoding='utf-8-sig')))[1:]}
 do('A_CPL_ref_centers',all(close(q[k],v)for k,v in {'J301':(0,40.356,180),'U52':(0,-43.5,180),'U51':(39.5,0,0),'U201':(-31.75,0,90),'MIC61':(16.3976,-34.3507,0)}.items()))
 Path('../Release/Mechanical/REFERENCE/interfaces.json').write_text(json.dumps(ans,indent=2))
-

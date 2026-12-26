@@ -1,5 +1,5 @@
 from release import *
-sys.path.insert(0,str(root.parents[1]/'tmp/renderlib'))
+sys.path.insert(0,str(root.parents[1]/'archive'/'tmp'/'renderlib'))
 import mitsuba as mi
 mi.set_variant('scalar_rgb')
 import numpy as np

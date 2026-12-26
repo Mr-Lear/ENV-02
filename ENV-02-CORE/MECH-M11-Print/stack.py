@@ -2,7 +2,7 @@
 from model import *
 import csv
 from math import pi, acos, degrees
-with open('../CORE-EVT-A/PinMap.csv',encoding='utf-8-sig') as f: netrows=list(csv.DictReader(f))
+with open('../../archive/ENV-02-CORE/CORE-EVT-A/PinMap.csv',encoding='utf-8-sig') as f: netrows=list(csv.DictReader(f))
 def net(ref):
     values={p['Net'] for p in netrows if p['Ref']==ref}
     assert len(values)==1
@@ -89,5 +89,4 @@ def full(lift=0,gauge=False):
         a[f'W{i+1}_'+nets[i]]=(loom(x,.65 if i<2 else .5,lift),
                               ['cc5037','273e48','259e95','dab048','987abb'][i],9)
     return a
-
 

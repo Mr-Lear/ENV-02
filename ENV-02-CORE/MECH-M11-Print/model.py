@@ -3,7 +3,7 @@ import json, math, sys, os
 from pathlib import Path
 root=Path(__file__).resolve().parent
 os.chdir(root)
-sys.path.insert(0,str(root.parents[1]/'tmp/cadlib'))
+sys.path.insert(0,str(root.parents[1]/'archive'/'tmp'/'cadlib'))
 import cadquery as cq
 import ezdxf
 from math import cos,sin,radians

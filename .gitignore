@@ -1,7 +1,4 @@
 # Local tooling, downloaded dependencies and scratch exports
-/tmp/*
-!/tmp/*.py
-/ENV-02-CORE/board-src/lib/
 __pycache__/
 *.py[cod]
 .venv/

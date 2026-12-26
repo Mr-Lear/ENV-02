@@ -23,7 +23,7 @@ for r,t in parts.items():
  color=(.68,.73,.74) if k in ('c3','usb') else (.82,.69,.38) if r[0]=='C' else (.12,.15,.18)
  app.add(so,name=r,color=cq.Color(*color))
 app.save(str(out/'A07-PCBA.step'))
-path=out.parent/'A04/Release/Mechanical/REFERENCE/M11-Base.step'
+path=out.parents[1]/'archive'/'ENV-02-CORE'/'A04/Release/Mechanical/REFERENCE/M11-Base.step'
 sleeves=cq.importers.importStep(str(path)).val().Solids()
 shell=next(so for so in sleeves if abs(so.BoundingBox().zmin-4.5)<.01 and abs(so.BoundingBox().zmax-19.5)<.01)
 overlaps={r:round(so.intersect(shell).Volume(),6)for r,so in models.items()}
@@ -34,4 +34,3 @@ test=cq.importers.importStep(str(out/'A07-PCBA.step')).val()
 assert test.isValid() and len(test.Solids())==32
 print('M11 sleeve interference, mm3',overlaps)
 textfile(out/'fit.json',json.dumps(dict(source=path.name,check='nominal bounding boxes vs sleeve, not full assembly',solids=32,overlap_mm3=overlaps),indent=2))
-

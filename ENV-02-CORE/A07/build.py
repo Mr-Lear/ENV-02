@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,collections
 out=Path(__file__).resolve().parent
-p=out.parent/'A05'/'ENV02-CORE-A05'
+p=out.parents[1]/'archive'/'ENV-02-CORE'/'A05'/'ENV02-CORE-A05'
 def rows(f):
  return [tuple(map(json.loads,l.removesuffix('|').split('||',1))) for l in f.read_text('utf8').splitlines() if l and not l.endswith('|||')]
 def active(f):
@@ -459,4 +459,3 @@ writeeda(proj/'pcb/Main.epcb2',[*lib.values(),pcb])
 writeeda(proj/'sch/Core/Core.ecfg',[sch])
 writeeda(proj/'sch/Core/P1.esch2',[*lib.values(),sheet])
 print('Wrote',len(groups),'SKUs',sum(map(len,groups.values())),'placements')
-

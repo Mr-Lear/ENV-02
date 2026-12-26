@@ -51,7 +51,7 @@
 - [反读记录](verification.json) 覆盖 121 个逻辑引脚、133 个实体焊盘、坐标、极性有关引脚及 BOM。物理焊盘多出 12 个，来自稳压器散热片、模组多焊盘地和麦克风四段地环。脚本按实际网络检查导通、异网间距、板边、孔间及内层避让。最小外层异网间距约 0.15 mm，外层最小板边间距约 0.395 mm。未替代工厂 DFM。
 - 首次上电前检查 5 V、3V3 对地无短路，并确认钽电容正负。先用限流 5 V 电源查静态异常，再以能满足模组启动峰值的电源检查 EN、3V3 波形和启动日志。3V3 异常、复位循环或过热立即断电。LDO 的发热随电流增加，按 5 V 输入、200 mA 平均负载估算约 0.34 W。须实测 USB 正反插、启动冲击、稳压器振荡、无线峰值与壳内温升。
 - USB 烧录后检查传感器应答、CRC 和连续读数，BLE 上报与串口比对。样机装壳前后分别静置对照参考温湿度计，再做持续发射试验。未经测试不承诺测量精度。
-- 直接运行 verify.py 可在本目录反读检查，无第三方依赖。源仓库内 build.py 从相邻 A05 读取板框、部分封装和数据格式，review.py 生成单页，fit.py 使用相邻 A04 机械参考。重建需 Python 3.11、Shapely 2、CadQuery。重建会更新工程，先保存任何手工修改。
+- 直接运行 verify.py 可在本目录反读检查，无第三方依赖。源仓库内 build.py 从仓库 `archive` 归档的 A05 旧版工程读取板框、部分封装和数据格式，review.py 生成单页，fit.py 使用 `archive` 归档的 A04 机械参考。重建需 Python 3.11、Shapely 2、CadQuery。重建会更新工程，先保存任何手工修改。
 
 ## 采集与校准
 
@@ -64,4 +64,3 @@
 ## 技术依据
 
 [乐鑫模组数据手册](https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.pdf)提供引脚、启动和电源建议。[乐鑫官方封装库](https://github.com/espressif/kicad-libraries/blob/main/footprints/Espressif.pretty/ESP32-C3-WROOM-02.kicad_mod)用于交叉检查焊盘位置。[奥松 AHT20 资料](https://www.aosong.com/userfiles/files/media/Data%20Sheet%20AHT20.pdf?hkey=EF798316E3902B6ED9A73243A3159BB0)用于核对总线接法。[AMS1117 资料](https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186)用于核对稳压和输出补偿。
-
